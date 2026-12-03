@@ -56,7 +56,7 @@
         warmups: [
             'What is in your number one spot from the whole trip, and what happened in that moment?',
             'Which part of New York surprised you most once you were there?',
-            'What did you bring with you that turned out to be especially useful?',
+            'Did you bring anything back from the trip besides clothes?',
             'Which meal or snack from the trip would you happily have again, and where did you have it?'
         ],
         expressions,
@@ -69,7 +69,7 @@
                 discussionTitle: 'Toronto: People and Local Life',
                 questions: [
                     'What was your first impression of Toronto when you arrived?',
-                    'Was there someone in Toronto—a local, staff member, or another visitor—you still remember? What happened?',
+                    'Could you imagine living in Toronto for a while? Why or why not?',
                     'Did you spend an evening out in Toronto? What do you remember about the atmosphere? If not, what would you have liked to do?',
                     'Which city felt easier to connect with people in, New York or Toronto? What moment gave you that impression?'
                 ]
@@ -83,8 +83,8 @@
                 questions: [
                     'What did you do—or wish you had done—on a New York evening, and how did the city feel different after dark?',
                     'What New York place or activity would you recommend to a friend for an evening out? Why that one?',
-                    'If you were out after dark, what made you feel comfortable—or less comfortable?',
-                    'Did you have an interaction with someone in New York that changed your impression of the city? What happened?'
+                    'Did anything about the prices surprise you when you went out in New York?',
+                    'Did any place in New York look familiar from a movie or TV show? How did it feel to see it in real life?'
                 ]
             },
             {
