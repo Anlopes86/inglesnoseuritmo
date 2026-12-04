@@ -233,6 +233,19 @@
             </section>`;
     }
 
+    function postMusicDiscussionSlide() {
+        if (!lesson.postMusicDiscussion) return '';
+        return `
+            <section class="slide" data-slide-kind="post-music-discussion">
+                <div class="text-center">
+                    <h2 class="text-4xl font-bold mb-6 ${accentText}"><i class="fas fa-comments" aria-hidden="true"></i> ${escapeHtml(lesson.postMusicDiscussion.title)}</h2>
+                    <div class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6">
+                        ${lesson.postMusicDiscussion.questions.map((question, index) => `<article class="debate-card text-left"><span class="debate-label ${debateColors[index]}">${debateLabels[index]}</span><p class="text-xl"><i class="fas ${debateIcons[index]} mr-2 ${accentText}" aria-hidden="true"></i>${escapeHtml(question)}</p></article>`).join('')}
+                    </div>
+                </div>
+            </section>`;
+    }
+
     function speakingSlide() {
         return `
             <section class="slide" data-slide-kind="speaking">
@@ -254,11 +267,11 @@
                     <div class="text-center">
                         <h2 class="text-4xl font-bold mb-5 ${accentText}"><i class="fas fa-pen-nib" aria-hidden="true"></i> Homework</h2>
                         <div class="bg-gray-800 p-7 rounded-2xl shadow-lg max-w-4xl mx-auto">
-                            <p class="text-xl mb-5 text-gray-300">Choose one option and write 120–180 words.</p>
+                            <p class="text-xl mb-5 text-gray-300">${escapeHtml(lesson.homeworkInstruction || 'Choose one option and write 120–180 words.')}</p>
                             <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-left">
                                 ${lesson.homework.map((item, index) => `<article class="bg-gray-700 p-4 rounded-xl border border-gray-600" data-homework-option="${index + 1}"><h3 class="${accentText} font-bold mb-2">Option ${index + 1}</h3><p>${escapeHtml(item)}</p></article>`).join('')}
                             </div>
-                            <p class="mt-6 text-lg text-gray-300">Use at least three expressions from the lesson and include one concrete example.</p>
+                            <p class="mt-6 text-lg text-gray-300">${escapeHtml(lesson.homeworkFooter || 'Use at least three expressions from the lesson and include one concrete example.')}</p>
                         </div>
                     </div>
                 </section>`;
@@ -291,6 +304,7 @@
         ${lesson.contexts[1] ? contextSlide(lesson.contexts[1], 1) : ''}
         ${songSlide(lesson.songs[2], 2)}
         ${debateSlide(lesson.songs[2], 2)}
+        ${postMusicDiscussionSlide()}
         ${practiceSlide()}
         ${speakingSlide()}
         ${homeworkSlide()}

@@ -3337,6 +3337,15 @@
                 "practice": "Building a small robot gave the students _____ _____ they could remember. → {gap}"
             }
         ],
+        "postMusicDiscussion": {
+            "title": "Beyond the Classroom",
+            "questions": [
+                "Is formal education preparing young people for the challenges of adult life?",
+                "What's one important skill schools should teach but usually don't?",
+                "Can someone become highly successful without a university degree?",
+                "Hot take: curiosity is more important than intelligence when it comes to learning. Do you agree?"
+            ]
+        },
         "songs": [
             {
                 "title": "Another Brick in the Wall, Pt. 2",
@@ -3346,10 +3355,10 @@
                 "angle": "A protest against rigid education—not against curiosity, knowledge, or good teachers.",
                 "discussionTitle": "Another Brick in the Wall — structure, freedom, and memorable teachers",
                 "questions": [
-                    "Which school rule helped your learning, and which only demanded obedience?",
-                    "How do different education systems balance discipline with independent thought?",
-                    "When does criticism of schooling become an excuse to stop learning?",
-                    "Hot take: a teacher should sometimes encourage a learner to challenge the curriculum. Where is the boundary?"
+                    "What's one school subject you wish had more practical activities instead of just theory?",
+                    "Have you ever had a teacher who made you enjoy a subject you didn't like? What did they do differently?",
+                    "If you could remove one thing from the school routine, what would it be?",
+                    "Do you think students should be allowed to use their phones during class for learning activities? Why or why not?"
                 ]
             },
             {
@@ -3360,10 +3369,10 @@
                 "angle": "Learning travels in both directions: adults guide younger people, and younger people challenge adults to grow.",
                 "discussionTitle": "",
                 "questions": [
-                    "Who taught you a lesson that changed how you treat other people?",
-                    "What knowledge should one generation deliberately pass to the next?",
-                    "Can advice remain useful when society and technology change quickly?",
-                    "Hot take: children often learn more from adult behavior than from adult explanations. Do you agree?"
+                    "What's one piece of advice you received from your parents or grandparents that you actually use today?",
+                    "What's something you learned from a friend that you probably wouldn't learn at school?",
+                    "Do you usually ask your parents for advice, or do you prefer figuring things out on your own?",
+                    "What's something adults often misunderstand about teenagers and young adults?"
                 ]
             },
             {
@@ -3374,99 +3383,113 @@
                 "angle": "A theatrical celebration of the moment structure disappears and summer freedom begins.",
                 "discussionTitle": "School's Out — freedom, holidays, and learning without noticing",
                 "questions": [
-                    "Which end-of-term memory still captures what school felt like for you?",
-                    "Why do school holidays carry such strong cultural meaning?",
-                    "Does freedom from school improve curiosity or simply provide necessary rest?",
-                    "Hot take: formal education should include longer breaks for independent projects. What might learners gain or lose?"
+                    "What's the first thing you usually want to do when exams are finally over?",
+                    "Would you rather have longer holidays or shorter holidays with more breaks during the year?",
+                    "What's something you always plan to do during your holidays but rarely actually do?",
+                    "If you had an entire month off with no responsibilities, how would you spend it?"
                 ]
             }
         ],
         "contexts": [
             {
-                "title": "The School of Real Life",
-                "kicker": "Choose a practical skill for a crowded timetable.",
-                "intro": "A secondary school can add one weekly course but must reduce time from another subject.",
-                "prompt": "Should it teach financial literacy, cooking, first aid, or digital safety, and what would learners actually do?",
+                "title": "The Skill You Can't Buy",
+                "kicker": "Imagine instant mastery.",
+                "intro": "Imagine you could instantly become excellent at one skill. You wouldn't need to study, practice or spend years learning it. You would simply know how to do it.",
+                "prompt": "Which skill would you choose, and how would instant mastery change your life?",
                 "cards": [
                     {
-                        "title": "Need",
-                        "text": "Use evidence from students' daily lives."
+                        "title": "Your Skill",
+                        "text": "What skill would you choose?"
                     },
                     {
-                        "title": "Practice",
-                        "text": "Design an activity, not another lecture."
+                        "title": "Why It Matters",
+                        "text": "Why is this skill interesting or valuable to you?"
                     },
                     {
-                        "title": "Trade-off",
-                        "text": "Name what timetable space will shrink."
+                        "title": "Your Preference",
+                        "text": "Would you prefer a creative, physical, intellectual or practical skill?"
                     },
                     {
-                        "title": "Measure",
-                        "text": "Show how the skill will be assessed."
+                        "title": "Daily Life",
+                        "text": "How would this ability change your daily life?"
+                    },
+                    {
+                        "title": "Your Purpose",
+                        "text": "Would you use it for fun, work or something else?"
                     }
                 ],
-                "icon": "fa-school"
+                "icon": "fa-wand-magic-sparkles"
             },
             {
-                "title": "Learning Lab: Make It Stick",
-                "kicker": "Redesign preparation after a failed exam.",
-                "intro": "A learner rereads notes for hours but cannot retrieve the ideas under pressure.",
-                "prompt": "Which seven-day plan would replace passive review with durable learning?",
+                "title": "The 30-Day Challenge",
+                "kicker": "Create a realistic plan with limited free time.",
+                "intro": "You and a friend have decided to learn something completely new in 30 days. You both have limited free time, so you need to create a realistic learning plan.",
+                "prompt": "Choose one skill and build a practical plan that both of you could follow.",
                 "cards": [
                     {
-                        "title": "Recall",
-                        "text": "Practice answering without notes."
+                        "title": "Choose",
+                        "text": "What will you learn? Play a few guitar songs, cook five dishes, learn basic Spanish, edit videos, run 5 kilometers or build a simple website."
                     },
                     {
-                        "title": "Spacing",
-                        "text": "Return to material across several days."
+                        "title": "Time",
+                        "text": "How much time can you dedicate each day?"
                     },
                     {
-                        "title": "Feedback",
-                        "text": "Correct mistakes soon after practice."
+                        "title": "First Week",
+                        "text": "What will you do during the first week?"
                     },
                     {
-                        "title": "Transfer",
-                        "text": "Apply the idea to a new problem."
+                        "title": "Progress",
+                        "text": "How will you measure your progress?"
+                    },
+                    {
+                        "title": "Difficulties",
+                        "text": "What difficulties might you face?"
+                    },
+                    {
+                        "title": "Giving Up",
+                        "text": "What will you do if one of you wants to give up?"
                     }
                 ],
-                "icon": "fa-brain"
+                "icon": "fa-calendar-days"
             }
         ],
         "practice": [
             {
-                "text": "Mina is a _____ _____, so she learned the booking system in one afternoon. → {gap}",
+                "text": "At her new job, Priya is a _____ _____. She could explain the new scheduling software to customers after only two training sessions. → {gap}",
                 "answer": "To be a quick study"
             },
             {
-                "text": "I _____ up basic Italian by talking with customers at the café. → {gap}",
+                "text": "After helping out at his aunt's restaurant every Saturday, Leo began to _____ _____ enough Spanish to take simple orders. → {gap}",
                 "answer": "To pick something up"
             },
             {
-                "text": "Before the interview, he _____ up on the spreadsheet skills he had not used recently. → {gap}",
+                "text": "Before the piano recital, Elena wants to _____ _____ on the pieces she learned as a teenager. → {gap}",
                 "answer": "To brush up on"
             },
             {
-                "text": "Through _____ and _____, we found a revision routine that actually worked. → {gap}",
+                "text": "The photographer adjusted the light, changed the angle and tried a new lens; through _____ and _____, he finally got the right shot. → {gap}",
                 "answer": "Trial and error"
             },
             {
-                "text": "The timeline helped the class _____ the _____ between three historical events. → {gap}",
+                "text": "Once the mechanic compared the warning lights, the old repair records and the customer's description, he was able to _____ the _____ and find the problem. → {gap}",
                 "answer": "To connect the dots"
             },
             {
-                "text": "Building a small robot gave the students _____ _____ they could remember. → {gap}",
+                "text": "The new cooking lesson is based on _____ _____: each participant prepares a dish instead of just watching a demonstration. → {gap}",
                 "answer": "Hands-on learning"
             }
         ],
         "speaking": {
-            "title": "Speak: Learning & Education",
+            "title": "The Student Becomes the Teacher",
             "icon": "fa-microphone-lines",
+            "instruction": "Now it's your turn to be the teacher. Choose something you know how to do and teach it to me as if I were a complete beginner. As the teacher, ask questions, demonstrate confusion and occasionally pretend not to understand.",
             "prompts": [
-                "Teach a useful skill in three clear stages?",
-                "Which mistake should a beginner expect?",
-                "How would you check understanding without giving a test?",
-                "What change would help a learner who needs more time?"
+                "What are you going to teach?",
+                "What are the first things a beginner needs to know?",
+                "What's a common mistake beginners make?",
+                "What's one useful trick or piece of advice?",
+                "How can someone practice independently?"
             ],
             "support": [
                 "To be a quick study",
@@ -3475,14 +3498,13 @@
                 "Trial and error"
             ]
         },
-        "homework": {
-            "task": "Design a seven-day plan to learn one small skill. Include a daily action, a likely mistake, and a way to check progress.",
-            "model": "I am usually a quick study when I can see a demonstration. This week I will pick up basic photo editing by practicing one tool each day and comparing my final image with the original.",
-            "requiredExpressions": [
-                "To be a quick study",
-                "To pick something up"
-            ]
-        },
+        "homework": [
+            "My 30-Day Challenge — Choose a skill you would like to learn and create a 30-day learning plan. Include what you want to learn, your daily or weekly activities, a possible difficulty, and how you will measure your progress.",
+            "Something I Learned the Hard Way — Tell a story about something you learned through mistakes, difficulties or trial and error. Include what you were trying to learn, what went wrong, what you learned from the experience, and what you would do differently today.",
+            "Teach Me Something — Record a short audio or video teaching something you know how to do. Include a brief introduction, at least three clear steps or instructions, one common beginner mistake, and one useful tip."
+        ],
+        "homeworkInstruction": "Choose only one option.",
+        "homeworkFooter": "Select the option that fits you best and prepare it for the next lesson.",
         "closing": "“Learning works best when curiosity has something real to do.”",
         "migration": {
             "source": "licao-17.html",
