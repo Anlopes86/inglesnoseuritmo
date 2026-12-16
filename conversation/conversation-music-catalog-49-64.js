@@ -920,70 +920,78 @@
         "songIndex": 0,
         "status": "provider-verified",
         "song": {
-            "title": "Birthday",
-            "artist": "The Beatles",
-            "displayTitle": "Birthday",
-            "displayArtist": "The Beatles",
-            "durationSeconds": 162,
-            "spotifyId": "1ABegtCPBMMJaMpfDyATjE"
+            "title": "22",
+            "artist": "Taylor Swift",
+            "displayTitle": "22",
+            "displayArtist": "Taylor Swift",
+            "durationSeconds": 230,
+            "spotifyId": "6ce41JVa6KFaryfmC2bu2W",
+            "brAvailabilityConfirmed": true
         },
         "lyrics": {
             "provider": "lrclib",
-            "lrclibId": 37004565,
+            "lrclibId": 7097843,
             "fallback": "lyricsovh",
             "cache": "sessionStorage",
-            "checkedAt": "2026-08-29"
+            "checkedAt": "2026-12-15"
         },
         "gaps": [
             {
                 "id": "gap-1",
-                "answer": "good",
-                "providerAnswer": "good",
+                "answer": "nights",
+                "providerAnswer": "nights",
                 "occurrence": 1,
                 "acceptedAnswers": [
-                    "good"
+                    "nights"
                 ]
             },
             {
                 "id": "gap-2",
-                "answer": "going",
-                "providerAnswer": "going",
+                "answer": "everything",
+                "providerAnswer": "everything",
                 "occurrence": 1,
                 "acceptedAnswers": [
-                    "going"
+                    "everything"
                 ]
             },
             {
                 "id": "gap-3",
-                "answer": "dance",
-                "providerAnswer": "dance",
+                "answer": "dancing",
+                "providerAnswer": "dancing",
                 "occurrence": 1,
                 "acceptedAnswers": [
-                    "dance"
+                    "dancing"
                 ]
             },
             {
                 "id": "gap-4",
-                "answer": "Take",
-                "providerAnswer": "Take",
-                "occurrence": 2,
+                "answer": "lonely",
+                "providerAnswer": "lonely",
+                "occurrence": 1,
                 "acceptedAnswers": [
-                    "Take"
+                    "lonely"
                 ]
             },
             {
                 "id": "gap-5",
-                "answer": "say",
-                "providerAnswer": "say",
-                "occurrence": 4,
+                "answer": "alright",
+                "providerAnswer": "alright",
+                "occurrence": 1,
                 "acceptedAnswers": [
-                    "say"
+                    "alright"
                 ]
             }
         ],
         "pedagogy": {
             "maxAttempts": 3,
-            "application": "What makes a celebration feel alive"
+            "application": "Birthday celebrations and friendship"
+        },
+        "verification": {
+            "lrclibMatch": true,
+            "exactSpotifyRecording": true,
+            "brRegion": true,
+            "fiveDistinctOccurrences": true,
+            "checkedAt": "2026-12-15"
         },
         "rights": {
             "usageScope": "private-course-runtime",
@@ -991,7 +999,7 @@
         }
     },
     {
-        "id": "conversation-l53-song-2",
+        "id": "conversation-l53-song-2-v2",
         "lessonNumber": 53,
         "songIndex": 1,
         "status": "provider-verified",
@@ -1005,19 +1013,19 @@
         },
         "lyrics": {
             "provider": "lrclib",
-            "lrclibId": 37478291,
+            "lrclibId": 5298420,
             "fallback": "lyricsovh",
             "cache": "sessionStorage",
-            "checkedAt": "2026-08-29"
+            "checkedAt": "2026-12-15"
         },
         "gaps": [
             {
                 "id": "gap-1",
-                "answer": "Herbert",
-                "providerAnswer": "Herbert",
-                "occurrence": 2,
+                "answer": "door",
+                "providerAnswer": "door",
+                "occurrence": 1,
                 "acceptedAnswers": [
-                    "Herbert"
+                    "door"
                 ]
             },
             {
@@ -1072,70 +1080,78 @@
         "songIndex": 2,
         "status": "provider-verified",
         "song": {
-            "title": "My Wish",
-            "artist": "Rascal Flatts",
-            "displayTitle": "My Wish",
-            "displayArtist": "Rascal Flatts",
-            "durationSeconds": 246,
-            "spotifyId": "5hKlxxRX96eR2Oi0auituc"
+            "title": "All I Need Is Love (feat. Disney's the Muppets)",
+            "artist": "CeeLo Green",
+            "displayTitle": "All I Need Is Love",
+            "displayArtist": "CeeLo Green feat. The Muppets",
+            "durationSeconds": 227,
+            "spotifyId": "4NsAGsVJO2oLZgDhZUKX6E",
+            "brAvailabilityConfirmed": true
         },
         "lyrics": {
             "provider": "lrclib",
-            "lrclibId": 37478633,
+            "lrclibId": 3835548,
             "fallback": "lyricsovh",
             "cache": "sessionStorage",
-            "checkedAt": "2026-08-29"
+            "checkedAt": "2026-12-15"
         },
         "gaps": [
             {
                 "id": "gap-1",
-                "answer": "anything",
-                "providerAnswer": "anything",
-                "occurrence": 2,
+                "answer": "santa",
+                "providerAnswer": "santa",
+                "occurrence": 1,
                 "acceptedAnswers": [
-                    "anything"
+                    "santa"
                 ]
             },
             {
                 "id": "gap-2",
-                "answer": "worries",
-                "providerAnswer": "worries",
+                "answer": "christmas",
+                "providerAnswer": "christmas",
                 "occurrence": 1,
                 "acceptedAnswers": [
-                    "worries"
+                    "christmas"
                 ]
             },
             {
                 "id": "gap-3",
-                "answer": "somebody",
-                "providerAnswer": "somebody",
-                "occurrence": 2,
+                "answer": "ladies",
+                "providerAnswer": "ladies",
+                "occurrence": 1,
                 "acceptedAnswers": [
-                    "somebody"
+                    "ladies"
                 ]
             },
             {
                 "id": "gap-4",
-                "answer": "carry",
-                "providerAnswer": "carry",
-                "occurrence": 2,
+                "answer": "wanna",
+                "providerAnswer": "wanna",
+                "occurrence": 1,
                 "acceptedAnswers": [
-                    "carry"
+                    "wanna"
                 ]
             },
             {
                 "id": "gap-5",
-                "answer": "never",
-                "providerAnswer": "never",
-                "occurrence": 6,
+                "answer": "please",
+                "providerAnswer": "please",
+                "occurrence": 1,
                 "acceptedAnswers": [
-                    "never"
+                    "please"
                 ]
             }
         ],
         "pedagogy": {
             "maxAttempts": 3,
-            "application": "Giving wishes instead of objects"
+            "application": "Generosity and Secret Santa"
+        },
+        "verification": {
+            "lrclibMatch": true,
+            "exactSpotifyRecording": true,
+            "brRegion": true,
+            "fiveDistinctOccurrences": true,
+            "checkedAt": "2026-12-15"
         },
         "rights": {
             "usageScope": "private-course-runtime",

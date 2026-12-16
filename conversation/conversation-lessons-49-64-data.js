@@ -278,21 +278,21 @@
         }),
 
         53: lesson({
-            title: 'Birthdays, Gifts & Celebration Personalities', icon: 'fa-cake-candles', accent: 'indigo',
+            title: 'Birthdays, Gifts & Secret Santa', icon: 'fa-cake-candles', accent: 'indigo',
             warmupTitle: 'Warm-up: Make a Wish', warmupIntro: 'Some people want a room full of balloons. Others want cake, two friends, and no public singing whatsoever.',
-            warmups: ['If you could relive one birthday just for the food or the company, which one would it be?', 'Do you enjoy organizing celebrations for other people?', 'Have you ever received a simple but thoughtful gift?', 'Do you prefer choosing your gift or being surprised?'],
+            warmups: ['If you could relive one birthday just for the food or the company, which one would it be?', 'Do you enjoy organizing celebrations for other people?', 'Have you ever received a simple but thoughtful gift?', 'Do you prefer choosing your gift or being surprised?', 'What small detail makes a birthday or holiday gathering feel special to you?', 'Have you ever taken part in a Secret Santa or gift exchange? What made it fun—or awkward?'],
             expressions: [
-                E('To mark the occasion','To do something special for an important event.','We took a group photo to mark the occasion.','A handwritten note is a simple way {gap}.'),
-                E('To make a fuss of someone','To give someone warm attention on a special day.','Her friends made a fuss of her at breakfast.','On birthdays, some families love {gap}.'),
-                E('A thoughtful gift','A present chosen with care for the receiver.','The playlist was a thoughtful gift.', 'Something handmade can be {gap}.'),
-                E('A surprise party','A celebration planned without the main person knowing.', 'They organized a surprise party in the garden.', 'Keeping {gap} secret requires a very quiet group chat.'),
-                E('A milestone birthday','A birthday considered especially significant.', 'Turning fifty was a milestone birthday for her.', 'The family planned a trip for {gap}.'),
-                E('It’s the thought that counts','Good intentions matter more than price or perfection.', 'The cake leaned to one side, but it’s the thought that counts.', 'The card arrived late; still, {gap}.')
+                E('To draw names','To choose each person’s gift recipient at random.','We draw names before the Secret Santa exchange.','Let’s {gap} before anyone buys a present.'),
+                E('To set a spending limit','To agree on the most everyone should spend.','The group set a spending limit of twenty dollars.','A clear budget helps everyone {gap}.'),
+                E('To keep it under wraps','To keep a plan or surprise secret.','We kept the gift exchange under wraps until the party.','Nobody should reveal their pick; we have to {gap}.'),
+                E('A low-key get-together','A small, relaxed social event.','We had a low-key get-together with snacks and a playlist.','Dinner at home with a few friends is {gap}.'),
+                E('A thoughtful gift','A present chosen with care for the receiver.','The playlist was a thoughtful gift.','A handmade card can turn a small present into {gap}.'),
+                E('It’s the thought that counts','Good intentions matter more than price or perfection.','The cake leaned to one side, but it’s the thought that counts.','The gift was simple, but {gap}.')
             ],
             songs: [
-                S('Birthday', 'The Beatles', null, 'Straightforward rock turns the occasion into an energetic invitation to celebrate together.', 'What makes a celebration feel alive', ['birthday', 'energetic', 'togetherness'], ['Do you usually enjoy your birthday?', 'Which birthday tradition do you like most?', 'Have you ever had or attended a surprise party?', 'What song would get people out of their seats at a birthday party you were throwing?']),
+                S('22', 'Taylor Swift', null, 'Upbeat pop turns a birthday celebration into a shared moment of freedom, friendship, and fun.', 'What makes a celebration feel alive', ['friends', 'upbeat', 'dancing'], ['Do you usually enjoy your birthday?', 'Which birthday tradition do you like most?', 'Have you ever had or attended a surprise party?', 'What song would get people out of their seats at a birthday party you were throwing?']),
                 S("It's My Party", 'Lesley Gore', null, 'Classic pop adds emotional drama to a party that is supposed to be joyful and public.', 'When the celebration does not follow the plan', ['party', 'dramatic', 'expectations'], ['Do you usually enjoy going to parties?', 'Have you ever left a party earlier than planned?', 'What helps you feel comfortable at a social event?', 'Do you prefer being the host or being a guest?']),
-                S('My Wish', 'Rascal Flatts', null, 'Country-pop turns a gift into words of encouragement for someone beginning another year or chapter.', 'Giving wishes instead of objects', ['wish', 'warm', 'encouragement'], ['Do you usually send personal birthday messages?', 'Which gift do you still remember clearly?', 'Do you prefer receiving experiences or physical gifts?', 'Have you ever received a gift that showed someone understood you well?'])
+                S('All I Need Is Love', 'CeeLo Green feat. The Muppets', null, 'A playful holiday song turns the exchange into a reminder that care and company matter more than an expensive present.', 'The meaning behind a thoughtful gift', ['holiday', 'generosity', 'togetherness'], ['What Christmas or end-of-year tradition do you look forward to most?', 'Which gift do you still remember clearly?', 'Do you prefer receiving experiences or physical gifts?', 'What makes a good Secret Santa gift for someone you do not know very well?'])
             ],
             contexts: [
                 C(
@@ -322,9 +322,9 @@
                     'fa-cake-candles'
                 )
             ],
-            speaking: {title:'Birthdays Worth Remembering',icon:'fa-calendar-check', instruction: 'Start with one birthday, gift, or surprise you still remember.', prompts:['How do you usually celebrate your birthday?', 'What is the most thoughtful gift you have received?', 'Have you ever helped organize a surprise?', 'Do adults make too much or too little fuss about birthdays?'],support:['To mark the occasion…', 'This gift is thoughtful because…', 'The guest of honor would prefer…', 'Our surprise Plan B is…']},
-            homework: ['Recommend a thoughtful gift for a real person and explain the details that guided your choice.', 'Plan a celebration for someone you know, using their preferences and a realistic budget.', 'Write a birthday message that is specific, warm, and natural.'],
-            closing: 'The best celebration fits the person, not a standard formula.'
+            speaking: {title:'Birthdays & Celebrations Worth Remembering',icon:'fa-calendar-check', instruction: 'Start with a birthday, end-of-year celebration, thoughtful gift, or Secret Santa you remember. Add one idea for making a celebration enjoyable for people with different personalities.', prompts:['What birthday or end-of-year celebration do you remember most clearly, and what made it special?', 'What is the most thoughtful gift you have received or given? How did it show that someone knew the person well?', 'Have you ever helped organize a surprise, party, or Secret Santa? What was your role?', 'If you were planning a Secret Santa or end-of-year gathering for people with different personalities, how would you make it fun for everyone without spending too much?'],support:['A low-key get-together…', 'We drew names…', 'We set a spending limit…', 'It’s the thought that counts…']},
+            homework: ['Plan a Secret Santa exchange with a simple budget, a few ground rules, and thoughtful gift ideas for three different people.', 'Plan an end-of-year celebration for people with different personalities, using a realistic budget.', 'Write a warm invitation to a birthday or end-of-year gathering and describe what guests can expect.'],
+            closing: 'The best celebrations make people feel remembered.'
         }),
 
         54: lesson({
