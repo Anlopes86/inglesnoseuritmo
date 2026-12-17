@@ -122,23 +122,23 @@
                 E('A level playing field', 'A situation in which everyone has a fair chance.', 'Clear rules create a level playing field.', 'Equal starting resources gave the teams {gap}.')
             ],
             songs: [
-                S('Pinball Wizard', 'The Who', null, 'Rock turns an unlikely player into a mysterious champion whose skill surprises everyone watching.', 'Unexpected ways to master a game', ['skill', 'energetic', 'surprise'], [
-                    'Do you enjoy games that depend on quick reactions?',
-                    'Have you ever become surprisingly good at a game?',
-                    'Do you prefer improving at one game or trying many different ones?',
-                    'Would you rather win through skill or through a lucky guess?'
+                S('Poker Face', 'Lady Gaga', null, 'Dance-pop uses poker language to play with bluffing, confidence, and the feelings people keep hidden.', 'Bluffing and keeping a straight face', ['poker', 'confident', 'hidden feelings'], [
+                    'What clues tell you that someone is hiding something in a game?',
+                    'What makes a game exciting for you?',
+                    'How good are you at card games?',
+                    'What games do you enjoy playing with other people?'
                 ]),
-                S('The Riddle', 'Nik Kershaw', null, 'Synth-pop wraps memorable images in a puzzle that invites listeners to search for connections.', 'Why unanswered questions stay interesting', ['riddle', 'mysterious', 'interpretation'], [
-                    'Do you enjoy riddles and logic puzzles?',
-                    'Have you ever spent too long trying to solve one puzzle?',
-                    'Do you usually ask for a hint or keep trying alone?',
-                    'Who would you bring to an escape room, and what would they be good at?'
+                S('Video Games', 'Lana Del Rey', null, 'A dreamy pop song places video games among the quiet routines and memories of a relationship.', 'Video games and ways to unwind', ['video games', 'dreamy', 'memories'], [
+                    'What kinds of video games do you enjoy, and what keeps them interesting?',
+                    'What do you like doing when you want to relax after a busy day?',
+                    'What games or hobbies do you enjoy doing with other people?',
+                    'What game did you enjoy most when you were younger?'
                 ]),
-                S('The Logical Song', 'Supertramp', null, 'Progressive pop-rock questions what it means to be logical, practical, and certain.', 'Logic versus imagination', ['logic', 'reflective', 'certainty'], [
-                    'When do you trust logic more than intuition?',
-                    'Do you like explaining how you reached an answer?',
-                    'Have you ever solved a problem in an unexpected way?',
-                    'Can games help you think differently in real situations?'
+                S('The Game of Love', 'Santana feat. Michelle Branch', null, 'A warm pop-rock duet uses the language of games to describe attraction and the uncertainty of romance.', 'Getting to know someone', ['romance', 'warm', 'uncertainty'], [
+                    'What do you and your friends like doing in your free time?',
+                    'Do you enjoy playing games with your girlfriend or boyfriend? What games do you like playing together?',
+                    'What do you like talking about when you meet someone new?',
+                    'What can people do to make a new person feel welcome?'
                 ])
             ],
             contexts: [
@@ -156,15 +156,15 @@
                     'fa-lock', { revealCards: true }
                 ),
                 C(
-                    'Would This Ruin Game Night?',
-                    'One game, one new rule',
-                    'Think of a game you’ve played with friends. Pick one new rule you’d try and tell me how it would change the game.',
-                    'Which rule would your friends argue about the most?',
+                    'Choose Your Game',
+                    'A free hour to play',
+                    'You have one free hour. Choose the kind of game you would enjoy playing.',
+                    'Which option would you choose, and what makes it a good way to spend your free time?',
                     [
-                        { title: 'One Do-Over', text: 'Everyone gets one chance to undo their own move.' },
-                        { title: 'Phones Down', text: 'Check your phone during the game and you miss a turn.' },
-                        { title: 'Catch Up', text: 'The player in last place gets an extra turn halfway through.' },
-                        { title: 'Score Swap', text: 'On the last turn, draw two names. Those players swap scores.' }
+                        { title: 'A Mobile Game', text: 'A quick game you can play on your phone during a break.' },
+                        { title: 'A Video Game', text: 'A game with a story, a challenge, or a world to explore.' },
+                        { title: 'A Card Game', text: 'A familiar game with simple rules and a little luck.' },
+                        { title: 'A Board Game', text: 'A relaxed game to enjoy with family or friends.' }
                     ],
                     'fa-dice'
                 )

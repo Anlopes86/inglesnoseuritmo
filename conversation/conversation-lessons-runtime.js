@@ -65,11 +65,15 @@
         const display = displaySong(song, index);
         const available = musicAvailableInRuntime(display.entry);
         const spotifyId = display.entry?.song?.spotifyId;
-        const player = available && /^[A-Za-z0-9]{22}$/.test(spotifyId || '')
+        const playerAvailable = Boolean(display.entry && (available || display.entry.status === 'metadata-only'))
+            && /^[A-Za-z0-9]{22}$/.test(spotifyId || '');
+        const player = playerAvailable
             ? `<iframe title="Play ${escapeHtml(display.title)} by ${escapeHtml(display.artist)} on Spotify" style="border-radius:12px" src="https://open.spotify.com/embed/track/${spotifyId}" width="100%" height="152" frameborder="0" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>`
             : '';
         const activity = available
             ? `<div class="conversation-music-cloze" data-conversation-music-cloze data-lesson-number="${lessonNumber}" data-song-index="${index}" data-publication-status="${escapeHtml(display.entry.status)}" data-music-state="idle"><div class="conversation-cloze-skeleton" aria-hidden="true"></div><p class="conversation-cloze-status">The lyrics activity will load when this slide opens.</p></div>`
+            : display.entry?.status === 'metadata-only'
+                ? '<div class="conversation-listening-unavailable" role="status"><i class="fas fa-headphones" aria-hidden="true"></i><div><strong>Listen to the song, then continue to the conversation questions.</strong></div></div>'
             : `<div class="conversation-listening-unavailable" role="status"><i class="fas fa-headphones" aria-hidden="true"></i><div><strong>Listening activity unavailable today</strong><p>Continue to the conversation prompts; your lesson progress is not affected.</p></div></div>`;
         return `
             <section class="slide" data-slide-kind="music" data-song-index="${index}">

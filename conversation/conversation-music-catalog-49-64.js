@@ -236,70 +236,31 @@
         "songIndex": 0,
         "status": "provider-verified",
         "song": {
-            "title": "Pinball Wizard",
-            "artist": "The Who",
-            "displayTitle": "Pinball Wizard",
-            "displayArtist": "The Who",
-            "durationSeconds": 181,
-            "spotifyId": "6LbbHFEajG9e4m0G3L47c4"
+            "title": "Poker Face",
+            "artist": "Lady Gaga",
+            "album": "The Fame",
+            "displayTitle": "Poker Face",
+            "displayArtist": "Lady Gaga",
+            "durationSeconds": 237,
+            "spotifyId": "5R8dQOPq8haW94K7mgERlO"
         },
         "lyrics": {
             "provider": "lrclib",
-            "lrclibId": 36939157,
+            "lrclibId": 30068429,
             "fallback": "lyricsovh",
             "cache": "sessionStorage",
-            "checkedAt": "2026-08-29"
+            "checkedAt": "2026-12-17"
         },
         "gaps": [
-            {
-                "id": "gap-1",
-                "answer": "mean",
-                "providerAnswer": "mean",
-                "occurrence": 1,
-                "acceptedAnswers": [
-                    "mean"
-                ]
-            },
-            {
-                "id": "gap-2",
-                "answer": "plays",
-                "providerAnswer": "plays",
-                "occurrence": 3,
-                "acceptedAnswers": [
-                    "plays"
-                ]
-            },
-            {
-                "id": "gap-3",
-                "answer": "think",
-                "providerAnswer": "think",
-                "occurrence": 1,
-                "acceptedAnswers": [
-                    "think"
-                ]
-            },
-            {
-                "id": "gap-4",
-                "answer": "seen",
-                "providerAnswer": "seen",
-                "occurrence": 2,
-                "acceptedAnswers": [
-                    "seen"
-                ]
-            },
-            {
-                "id": "gap-5",
-                "answer": "table",
-                "providerAnswer": "table",
-                "occurrence": 2,
-                "acceptedAnswers": [
-                    "table"
-                ]
-            }
+            { "id": "gap-1", "answer": "heart", "providerAnswer": "heart", "occurrence": 1, "acceptedAnswers": ["heart"] },
+            { "id": "gap-2", "answer": "hold", "providerAnswer": "hold", "occurrence": 1, "acceptedAnswers": ["hold"] },
+            { "id": "gap-3", "answer": "fold", "providerAnswer": "fold", "occurrence": 1, "acceptedAnswers": ["fold"] },
+            { "id": "gap-4", "answer": "play", "providerAnswer": "play", "occurrence": 2, "acceptedAnswers": ["play"] },
+            { "id": "gap-5", "answer": "love", "providerAnswer": "love", "occurrence": 4, "acceptedAnswers": ["love"] }
         ],
         "pedagogy": {
             "maxAttempts": 3,
-            "application": "Unexpected ways to master a game"
+            "application": "Bluffing and keeping a straight face"
         },
         "rights": {
             "usageScope": "private-course-runtime",
@@ -312,70 +273,31 @@
         "songIndex": 1,
         "status": "provider-verified",
         "song": {
-            "title": "The Riddle",
-            "artist": "Nik Kershaw",
-            "displayTitle": "The Riddle",
-            "displayArtist": "Nik Kershaw",
-            "durationSeconds": 233,
-            "spotifyId": "2Gmd9BitEz234M0E3B7G42"
+            "title": "Video Games",
+            "artist": "Lana Del Rey",
+            "album": "Lana Del Rey EP",
+            "displayTitle": "Video Games",
+            "displayArtist": "Lana Del Rey",
+            "durationSeconds": 281,
+            "spotifyId": "2Ugj9TN456mWF0I9STeuIf"
         },
         "lyrics": {
             "provider": "lrclib",
-            "lrclibId": 36938604,
+            "lrclibId": 8031626,
             "fallback": "lyricsovh",
             "cache": "sessionStorage",
-            "checkedAt": "2026-08-29"
+            "checkedAt": "2026-12-17"
         },
         "gaps": [
-            {
-                "id": "gap-1",
-                "answer": "beacon",
-                "providerAnswer": "beacon",
-                "occurrence": 1,
-                "acceptedAnswers": [
-                    "beacon"
-                ]
-            },
-            {
-                "id": "gap-2",
-                "answer": "men",
-                "providerAnswer": "men",
-                "occurrence": 2,
-                "acceptedAnswers": [
-                    "men"
-                ]
-            },
-            {
-                "id": "gap-3",
-                "answer": "strange",
-                "providerAnswer": "strange",
-                "occurrence": 2,
-                "acceptedAnswers": [
-                    "strange"
-                ]
-            },
-            {
-                "id": "gap-4",
-                "answer": "river",
-                "providerAnswer": "river",
-                "occurrence": 3,
-                "acceptedAnswers": [
-                    "river"
-                ]
-            },
-            {
-                "id": "gap-5",
-                "answer": "fight",
-                "providerAnswer": "fight",
-                "occurrence": 3,
-                "acceptedAnswers": [
-                    "fight"
-                ]
-            }
+            { "id": "gap-1", "answer": "car", "providerAnswer": "car", "occurrence": 1, "acceptedAnswers": ["car"] },
+            { "id": "gap-2", "answer": "beer", "providerAnswer": "beer", "occurrence": 1, "acceptedAnswers": ["beer"] },
+            { "id": "gap-3", "answer": "name", "providerAnswer": "name", "occurrence": 1, "acceptedAnswers": ["name"] },
+            { "id": "gap-4", "answer": "kiss", "providerAnswer": "kiss", "occurrence": 1, "acceptedAnswers": ["kiss"] },
+            { "id": "gap-5", "answer": "friends", "providerAnswer": "friends", "occurrence": 1, "acceptedAnswers": ["friends"] }
         ],
         "pedagogy": {
             "maxAttempts": 3,
-            "application": "Why unanswered questions stay interesting"
+            "application": "Video games and ways to unwind"
         },
         "rights": {
             "usageScope": "private-course-runtime",
@@ -388,70 +310,31 @@
         "songIndex": 2,
         "status": "provider-verified",
         "song": {
-            "title": "The Logical Song",
-            "artist": "Supertramp",
-            "displayTitle": "The Logical Song",
-            "displayArtist": "Supertramp",
-            "durationSeconds": 247,
-            "spotifyId": "4NcLRJO8OhQMQG53z6UHH1"
+            "title": "The Game of Love",
+            "artist": "Santana",
+            "album": "Shaman",
+            "displayTitle": "The Game of Love",
+            "displayArtist": "Santana feat. Michelle Branch",
+            "durationSeconds": 262,
+            "spotifyId": "7013hAyMJjl1dd79QzbPk0"
         },
         "lyrics": {
             "provider": "lrclib",
-            "lrclibId": 37019186,
+            "lrclibId": 1856668,
             "fallback": "lyricsovh",
             "cache": "sessionStorage",
-            "checkedAt": "2026-08-29"
+            "checkedAt": "2026-12-17"
         },
         "gaps": [
-            {
-                "id": "gap-1",
-                "answer": "responsible",
-                "providerAnswer": "responsible",
-                "occurrence": 1,
-                "acceptedAnswers": [
-                    "responsible"
-                ]
-            },
-            {
-                "id": "gap-2",
-                "answer": "questions",
-                "providerAnswer": "questions",
-                "occurrence": 1,
-                "acceptedAnswers": [
-                    "questions"
-                ]
-            },
-            {
-                "id": "gap-3",
-                "answer": "absurd",
-                "providerAnswer": "absurd",
-                "occurrence": 1,
-                "acceptedAnswers": [
-                    "absurd"
-                ]
-            },
-            {
-                "id": "gap-4",
-                "answer": "asleep",
-                "providerAnswer": "asleep",
-                "occurrence": 2,
-                "acceptedAnswers": [
-                    "asleep"
-                ]
-            },
-            {
-                "id": "gap-5",
-                "answer": "sounds",
-                "providerAnswer": "sounds",
-                "occurrence": 2,
-                "acceptedAnswers": [
-                    "sounds"
-                ]
-            }
+            { "id": "gap-1", "answer": "lonely", "providerAnswer": "lonely", "occurrence": 1, "acceptedAnswers": ["lonely"] },
+            { "id": "gap-2", "answer": "play", "providerAnswer": "play", "occurrence": 1, "acceptedAnswers": ["play"] },
+            { "id": "gap-3", "answer": "door", "providerAnswer": "door", "occurrence": 1, "acceptedAnswers": ["door"] },
+            { "id": "gap-4", "answer": "baby", "providerAnswer": "baby", "occurrence": 1, "acceptedAnswers": ["baby"] },
+            { "id": "gap-5", "answer": "make", "providerAnswer": "make", "occurrence": 1, "acceptedAnswers": ["make"] }
         ],
         "pedagogy": {
             "maxAttempts": 3,
-            "application": "Logic versus imagination"
+            "application": "Getting to know someone"
         },
         "rights": {
             "usageScope": "private-course-runtime",
