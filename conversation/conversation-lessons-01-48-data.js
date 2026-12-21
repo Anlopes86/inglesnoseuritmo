@@ -9693,199 +9693,201 @@
         "icon": "fa-comments",
         "accent": "green",
         "warmupTitle": "Warm-up: Everyday Life in 2050",
-        "warmupIntro": "Answer quickly: yes, no, or maybe — and give one reason.",
+        "warmupIntro": "Share your ideas about the future. Start with any question.",
         "warmups": [
-            "Will people still carry smartphones in 2050?",
-            "Will cash, keys, and passwords disappear?",
-            "Will most homes have a robot that does at least one chore?",
-            "Would you eat a meal made by a 3D food printer?",
-            "Which current inconvenience would you be happiest to leave behind by 2050?"
+            "What do you think your life will be like in 2050?",
+            "What technology would you love to have in your house?",
+            "What will university classes look like in the future?",
+            "Would you let a robot do your homework? Why?",
+            "What do you think people in 2050 will find strange about our lives today?"
         ],
         "expressions": [
             {
                 "term": "A thing of the past",
                 "meaning": "Something that is no longer used or common.",
-                "example": "Disposable plastic cards may become a thing of the past in many cities.",
-                "practice": "Disposable plastic cards may become a _____ of the _____ in many cities. → {gap}"
+                "example": "Paper textbooks may become a thing of the past.",
+                "practice": "Paper textbooks may become a _____ of the _____ . -> {gap}"
             },
             {
                 "term": "To become the norm",
-                "meaning": "To become usual, expected, or standard.",
-                "example": "Four-day workweeks could become the norm if trials continue to show good results.",
-                "practice": "Four-day workweeks could _____ the _____ if trials continue to show good results. → {gap}"
+                "meaning": "To become usual or expected.",
+                "example": "Studying with AI might become the norm.",
+                "practice": "Studying with AI might _____ the _____ . -> {gap}"
             },
             {
                 "term": "Just around the corner",
                 "meaning": "Likely to happen very soon.",
-                "example": "Affordable home batteries may be just around the corner, but access still matters.",
-                "practice": "Affordable home batteries may be _____ _____ the _____, but access still matters. → {gap}"
+                "example": "A new generation of smartphones is just around the corner.",
+                "practice": "A new generation of smartphones is _____ _____ the _____ . -> {gap}"
             },
             {
                 "term": "To take over",
-                "meaning": "To assume control or replace someone in a task.",
-                "example": "Robots may take over dangerous inspections while people handle judgment and repair.",
-                "practice": "Robots may _____ _____ dangerous inspections while people handle judgment and repair. → {gap}"
+                "meaning": "To take control of something or replace someone in a task.",
+                "example": "Robots might take over some jobs.",
+                "practice": "Robots might _____ _____ some jobs. -> {gap}"
             },
             {
                 "term": "To rely on",
                 "meaning": "To depend on someone or something.",
-                "example": "A resilient city should not rely on one digital system for essential services.",
-                "practice": "A resilient city should not _____ on one digital system for essential services. → {gap}"
+                "example": "We already rely on our phones for almost everything.",
+                "practice": "We already _____ on our phones for almost everything. -> {gap}"
             },
             {
-                "term": "To sound far-fetched",
-                "meaning": "To seem strange, extreme, or difficult to believe.",
-                "example": "A hotel on the Moon sounds far-fetched until we compare it with earlier predictions.",
-                "practice": "A hotel on the Moon _____ _____ until we compare it with earlier predictions. → {gap}"
+                "term": "In the long run",
+                "meaning": "Over a long period of time, in the end.",
+                "example": "Studying every day will help you in the long run.",
+                "practice": "Studying every day will help you _____ the _____ _____ . -> {gap}"
             }
         ],
         "songs": [
             {
                 "title": "Year 3000",
                 "artist": "Jonas Brothers",
-                "sourceEmbed": "https://open.spotify.com/embed/track/7BbyWKteSctTKe696qf7fw",
-                "spotifyId": "7BbyWKteSctTKe696qf7fw",
-                "angle": "Theme: playful and exaggerated predictions about life in the distant future.",
-                "discussionTitle": "Year 3000 - Funny Future Predictions",
+                "sourceEmbed": "https://open.spotify.com/embed/track/2PUyaQbFBLZOhOi5pLUugC",
+                "spotifyId": "2PUyaQbFBLZOhOi5pLUugC",
+                "angle": "Imagine visiting a very different future.",
+                "discussionTitle": "Funny Future Predictions",
                 "questions": [
-                    "Which object from daily life today might look ridiculous to someone in the year 3000?",
-                    "Would living underwater solve a problem or mainly create new ones?",
-                    "Which playful prediction helps us question a real habit today?",
-                    "Hot take: future stories reveal more about the present than the future. What supports your view?"
+                    "What would you miss most if you lived underwater?",
+                    "What would your house look like in the year 3000?",
+                    "What would you love to see if you could travel to the future?"
                 ]
             },
             {
-                "title": "Hope for the Future",
-                "artist": "Paul McCartney",
-                "sourceEmbed": "https://open.spotify.com/embed/track/4w8S8xFq4ws4zhRX1CMWsh",
-                "spotifyId": "4w8S8xFq4ws4zhRX1CMWsh",
-                "angle": "Theme: building a better future together, facing challenges, and refusing to lose hope.",
-                "discussionTitle": "Hope for the Future - Turning Hope into Action",
+                "title": "Virtual Insanity",
+                "artist": "Jamiroquai",
+                "sourceEmbed": "https://open.spotify.com/embed/track/4UQDZlZhGUDoYMohwrY28v",
+                "spotifyId": "4UQDZlZhGUDoYMohwrY28v",
+                "angle": "Listen for the way the song talks about technology and everyday life.",
+                "discussionTitle": "Technology in Daily Life",
                 "questions": [
-                    "When you imagine 2050, which feeling appears first, and what evidence influences it?",
-                    "Which change would improve daily life most: cleaner energy, better healthcare, shorter workdays, or another?",
-                    "Which major problem seems hardest to solve, and what smaller step is still possible?",
-                    "Hot take: hopeful future stories are useful only when they point toward action. Do you agree?"
+                    "What do you use your phone for the most?",
+                    "What technology do you find difficult to live without?",
+                    "What would you do if you couldn’t use your phone for a week?"
                 ]
             },
             {
-                "title": "Welcome to the Future",
-                "artist": "Brad Paisley",
-                "sourceEmbed": "https://open.spotify.com/embed/track/2qfGMqnRjiE4opZ4cBT65F",
-                "spotifyId": "2qfGMqnRjiE4opZ4cBT65F",
-                "angle": "Theme: yesterday's impossible ideas becoming ordinary parts of everyday life.",
-                "discussionTitle": "Welcome to the Future - Yesterday's Dreams, Today's Routine",
+                "title": "Welcome to the Internet",
+                "artist": "Bo Burnham",
+                "sourceEmbed": "https://open.spotify.com/embed/track/3s44Qv8x974tm0ueLexMWN",
+                "spotifyId": "3s44Qv8x974tm0ueLexMWN",
+                "angle": "The song is fast and contains explicit language. Listen for the different things the internet offers.",
+                "discussionTitle": "Life Online",
                 "questions": [
-                    "Which technological change in your lifetime has most altered an everyday routine?",
-                    "The song connects technological progress with a painful historical memory. Why is it important to discuss both progress and unequal experience?",
-                    "Can society call itself advanced if major benefits are not shared fairly?",
-                    "Hot take: social progress is a better measure of the future than new devices. How would you measure it?"
+                    "What do you usually do when you go online?",
+                    "What makes you spend more time on an app than you planned?",
+                    "How do you think social media will change in the next 20 years?"
                 ]
             }
         ],
         "contexts": [
             {
-                "title": "A Morning in 2050",
-                "kicker": "Design a future routine around human needs.",
-                "intro": "A city introduces driverless buses, dynamic electricity prices, and digital health checks before work.",
-                "prompt": "Which change improves an ordinary morning, and which needs a human alternative?",
+                "title": "Your Life in 2050",
+                "kicker": "Choose one topic and describe your life.",
+                "intro": "Imagine you are living in 2050. Pick a topic to start the conversation.",
+                "prompt": "Which topic would you like to talk about next?",
                 "cards": [
                     {
-                        "title": "Transport",
-                        "text": "Keep service accessible without a smartphone."
+                        "title": "Home",
+                        "text": "Where do you live? What can your house do?"
                     },
                     {
-                        "title": "Energy",
-                        "text": "Protect households that cannot shift usage."
+                        "title": "Work",
+                        "text": "What do you do for a living? Where do you work?"
                     },
                     {
-                        "title": "Health",
-                        "text": "Limit what employers can see."
+                        "title": "Transportation",
+                        "text": "How do you get around?"
                     },
                     {
-                        "title": "Choice",
-                        "text": "Preserve a non-digital route for essential services."
+                        "title": "Free Time",
+                        "text": "What do you do for fun?"
                     }
                 ],
-                "icon": "fa-bus"
+                "icon": "fa-house"
             },
             {
-                "title": "The Neighborhood Heat Plan",
-                "kicker": "Prepare for a future already becoming visible.",
-                "intro": "Longer heatwaves threaten older residents while home cooling remains expensive.",
-                "prompt": "What should the neighborhood build now rather than waiting for better technology?",
+                "title": "Pick One for Your Future",
+                "kicker": "Choose one option and explain why.",
+                "intro": "Imagine these options are available in 2050. Pick a card and make your choice.",
+                "prompt": "What would be the best thing about your choice? What could go wrong?",
                 "cards": [
                     {
-                        "title": "Shade",
-                        "text": "Map streets and stops that need trees or cover."
+                        "title": "At Home",
+                        "text": "A robot that cleans your house or a robot that cooks your meals?"
                     },
                     {
-                        "title": "Buildings",
-                        "text": "Create cool shared indoor spaces."
+                        "title": "Food",
+                        "text": "A 3D printed meal or a meal from your favorite restaurant?"
                     },
                     {
-                        "title": "People",
-                        "text": "Organize check-ins for isolated residents."
+                        "title": "Getting Around",
+                        "text": "A self-driving car or a flying car?"
                     },
                     {
-                        "title": "Power",
-                        "text": "Plan for outages during extreme demand."
+                        "title": "Work",
+                        "text": "A four-day workweek or a higher salary?"
+                    },
+                    {
+                        "title": "Classes",
+                        "text": "An AI professor or a human professor?"
                     }
                 ],
-                "icon": "fa-temperature-high"
+                "icon": "fa-sliders"
             }
         ],
         "practice": [
             {
-                "text": "Disposable plastic cards may become a _____ of the _____ in many cities. → {gap}",
+                "text": "Paper textbooks may become a _____ of the _____ . -> {gap}",
                 "answer": "A thing of the past"
             },
             {
-                "text": "Four-day workweeks could _____ the _____ if trials continue to show good results. → {gap}",
+                "text": "Studying with AI might _____ the _____ . -> {gap}",
                 "answer": "To become the norm"
             },
             {
-                "text": "Affordable home batteries may be _____ _____ the _____, but access still matters. → {gap}",
+                "text": "A new generation of smartphones is _____ _____ the _____ . -> {gap}",
                 "answer": "Just around the corner"
             },
             {
-                "text": "Robots may _____ _____ dangerous inspections while people handle judgment and repair. → {gap}",
+                "text": "Robots might _____ _____ some jobs. -> {gap}",
                 "answer": "To take over"
             },
             {
-                "text": "A resilient city should not _____ on one digital system for essential services. → {gap}",
+                "text": "We already _____ on our phones for almost everything. -> {gap}",
                 "answer": "To rely on"
             },
             {
-                "text": "A hotel on the Moon _____ _____ until we compare it with earlier predictions. → {gap}",
-                "answer": "To sound far-fetched"
+                "text": "Studying every day will help you _____ the _____ _____ . -> {gap}",
+                "answer": "In the long run"
             }
         ],
         "speaking": {
-            "title": "Speak: Everyday Life in 2050",
+            "title": "My Life in 2050",
             "icon": "fa-microphone-lines",
+            "instruction": "Complete the sentences about your future. Start with any sentence and talk about your ideas.",
             "prompts": [
-                "Describe an ordinary morning in 2050 through three concrete details?",
-                "Which service would work better, and for whom?",
-                "What non-digital alternative must remain?",
-                "Which decision made today could move that future closer?"
+                "In 2050, I think I will live in...",
+                "I will probably work...",
+                "At home, I will have...",
+                "I think people will use...",
+                "One thing I hope will disappear is..."
             ],
             "support": [
                 "A thing of the past",
                 "To become the norm",
                 "Just around the corner",
-                "To take over"
+                "In the long run"
             ]
         },
-        "homework": {
-            "task": "Describe one realistic change to everyday life by 2050 in 100-150 words. Explain who benefits, who may be excluded, and what alternative should remain.",
-            "model": "By 2050, some repetitive chores have become a thing of the past, and shared clean transport has become the norm. However, access is still unequal, so today's choices matter.",
-            "requiredExpressions": [
-                "A thing of the past",
-                "To become the norm"
-            ]
-        },
-        "closing": "See you in 2050 — if robots haven't taken over the class!",
+        "homeworkInstruction": "Choose one option and write 80-100 words.",
+        "homework": [
+            "My Future in 2050: Describe where you think you will live, what you will do for work, and what technology you will use. Include one thing you hope will be different.",
+            "Then and Now: Compare one part of your life today with how you think it will be in 2050. Explain which version you would prefer and why.",
+            "A Day at University in 2050: Describe a typical day for a student, including classes, studying, and free time. Say what you would enjoy about it."
+        ],
+        "homeworkFooter": "Use at least two expressions from the lesson and include one concrete example.",
+        "closing": "See you in 2050 - if robots haven't taken over the class!",
         "migration": {
             "source": "licao-48.html",
             "sourceSlides": 13,

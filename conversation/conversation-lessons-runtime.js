@@ -67,8 +67,9 @@
         const spotifyId = display.entry?.song?.spotifyId;
         const playerAvailable = Boolean(display.entry && (available || display.entry.status === 'metadata-only'))
             && /^[A-Za-z0-9]{22}$/.test(spotifyId || '');
+        const playerHeight = display.entry?.song?.audioOnly ? 80 : 152;
         const player = playerAvailable
-            ? `<iframe title="Play ${escapeHtml(display.title)} by ${escapeHtml(display.artist)} on Spotify" style="border-radius:12px" src="https://open.spotify.com/embed/track/${spotifyId}" width="100%" height="152" frameborder="0" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>`
+            ? `<iframe title="Play ${escapeHtml(display.title)} by ${escapeHtml(display.artist)} on Spotify" style="border-radius:12px" src="https://open.spotify.com/embed/track/${spotifyId}" width="100%" height="${playerHeight}" frameborder="0" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>`
             : '';
         const activity = available
             ? `<div class="conversation-music-cloze" data-conversation-music-cloze data-lesson-number="${lessonNumber}" data-song-index="${index}" data-publication-status="${escapeHtml(display.entry.status)}" data-music-state="idle"><div class="conversation-cloze-skeleton" aria-hidden="true"></div><p class="conversation-cloze-status">The lyrics activity will load when this slide opens.</p></div>`

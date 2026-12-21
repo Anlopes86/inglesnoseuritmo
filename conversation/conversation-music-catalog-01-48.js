@@ -13411,32 +13411,22 @@
         "lessonNumber": 48,
         "songIndex": 0,
         "status": "draft-until-provider-match",
-        "draftReasons": [
-            "BR availability requires human audit with an authenticated Spotify market check",
-            "exact recording/version and five occurrences require human playback audit"
-        ],
+        "draftReasons": ["Spotify availability in Brazil and audio alignment still need a listening check."],
         "song": {
             "title": "Year 3000",
             "artist": "Jonas Brothers",
+            "album": "It's About Time",
             "displayTitle": "Year 3000",
             "displayArtist": "Jonas Brothers",
-            "version": "Year 3000",
-            "album": null,
-            "releaseDate": "2006-08-08T00:00:00Z",
-            "durationSeconds": 202,
-            "spotifyId": "7BbyWKteSctTKe696qf7fw",
-            "spotifyEmbedPlayableAtCheck": true,
-            "brAvailabilityConfirmed": false
+            "durationSeconds": 200,
+            "spotifyId": "2PUyaQbFBLZOhOi5pLUugC"
         },
         "lyrics": {
             "provider": "lrclib",
-            "lrclibId": 17522622,
-            "providerTrackName": "Year 3000",
-            "providerArtistName": "Jonas Brothers",
-            "providerDurationSeconds": 202.0049024,
+            "lrclibId": 1728386,
             "fallback": "lyricsovh",
             "cache": "sessionStorage",
-            "checkedAt": "2026-09-02"
+            "checkedAt": "2026-12-17"
         },
         "gaps": [
             {
@@ -13452,22 +13442,13 @@
                 "id": "gap-2",
                 "answer": "another",
                 "providerAnswer": "another",
-                "occurrence": 3,
+                "occurrence": 2,
                 "acceptedAnswers": [
                     "another"
                 ]
             },
             {
                 "id": "gap-3",
-                "answer": "Everybody",
-                "providerAnswer": "Everybody",
-                "occurrence": 1,
-                "acceptedAnswers": [
-                    "Everybody"
-                ]
-            },
-            {
-                "id": "gap-4",
                 "answer": "changed",
                 "providerAnswer": "changed",
                 "occurrence": 3,
@@ -13476,25 +13457,27 @@
                 ]
             },
             {
-                "id": "gap-5",
+                "id": "gap-4",
                 "answer": "lived",
                 "providerAnswer": "lived",
-                "occurrence": 5,
+                "occurrence": 3,
                 "acceptedAnswers": [
                     "lived"
+                ]
+            },
+            {
+                "id": "gap-5",
+                "answer": "future",
+                "providerAnswer": "future",
+                "occurrence": 1,
+                "acceptedAnswers": [
+                    "future"
                 ]
             }
         ],
         "pedagogy": {
             "maxAttempts": 3,
-            "application": "Year 3000 - Funny Future Predictions"
-        },
-        "verification": {
-            "spotifyRecordingConfirmed": false,
-            "brAvailabilityConfirmed": false,
-            "lrclibRecordingConfirmed": false,
-            "fiveOccurrencesAudited": false,
-            "activityPlaybackTested": false
+            "application": "Funny Future Predictions"
         },
         "rights": {
             "usageScope": "private-course-runtime",
@@ -13506,90 +13489,73 @@
         "lessonNumber": 48,
         "songIndex": 1,
         "status": "draft-until-provider-match",
-        "draftReasons": [
-            "BR availability requires human audit with an authenticated Spotify market check",
-            "exact recording/version and five occurrences require human playback audit"
-        ],
+        "draftReasons": ["Spotify availability in Brazil and audio alignment still need a listening check."],
         "song": {
-            "title": "Hope For The Future",
-            "artist": "Paul McCartney",
-            "displayTitle": "Hope for the Future",
-            "displayArtist": "Paul McCartney",
-            "version": "Hope For The Future",
-            "album": null,
-            "releaseDate": "2016-06-10T00:00:00Z",
-            "durationSeconds": 249,
-            "spotifyId": "4w8S8xFq4ws4zhRX1CMWsh",
-            "spotifyEmbedPlayableAtCheck": true,
-            "brAvailabilityConfirmed": false
+            "title": "Virtual Insanity",
+            "artist": "Jamiroquai",
+            "album": "High Times",
+            "displayTitle": "Virtual Insanity",
+            "displayArtist": "Jamiroquai",
+            "durationSeconds": 229,
+            "spotifyId": "4UQDZlZhGUDoYMohwrY28v"
         },
         "lyrics": {
             "provider": "lrclib",
-            "lrclibId": 37258277,
-            "providerTrackName": "Hope for the Future",
-            "providerArtistName": "Paul McCartney",
-            "providerDurationSeconds": 249,
+            "lrclibId": 4715876,
             "fallback": "lyricsovh",
             "cache": "sessionStorage",
-            "checkedAt": "2026-09-02"
+            "checkedAt": "2026-12-17"
         },
         "gaps": [
             {
                 "id": "gap-1",
-                "answer": "will",
-                "providerAnswer": "will",
-                "occurrence": 3,
+                "answer": "things",
+                "providerAnswer": "things",
+                "occurrence": 1,
                 "acceptedAnswers": [
-                    "will"
+                    "things"
                 ]
             },
             {
                 "id": "gap-2",
-                "answer": "unfold",
-                "providerAnswer": "unfold",
+                "answer": "world",
+                "providerAnswer": "world",
                 "occurrence": 1,
                 "acceptedAnswers": [
-                    "unfold"
+                    "world"
                 ]
             },
             {
                 "id": "gap-3",
-                "answer": "believe",
-                "providerAnswer": "believe",
+                "answer": "technology",
+                "providerAnswer": "technology",
                 "occurrence": 1,
                 "acceptedAnswers": [
-                    "believe"
+                    "technology"
                 ]
             },
             {
                 "id": "gap-4",
-                "answer": "call",
-                "providerAnswer": "call",
-                "occurrence": 2,
+                "answer": "dance",
+                "providerAnswer": "dance",
+                "occurrence": 1,
                 "acceptedAnswers": [
-                    "call"
+                    "dance"
                 ]
             },
             {
                 "id": "gap-5",
-                "answer": "Lighting",
-                "providerAnswer": "Lighting",
-                "occurrence": 2,
+                "answer": "life",
+                "providerAnswer": "life",
+                "occurrence": 1,
                 "acceptedAnswers": [
-                    "Lighting"
+                    "life"
                 ]
             }
         ],
         "pedagogy": {
             "maxAttempts": 3,
-            "application": "Hope for the Future - Turning Hope into Action"
-        },
-        "verification": {
-            "spotifyRecordingConfirmed": false,
-            "brAvailabilityConfirmed": false,
-            "lrclibRecordingConfirmed": false,
-            "fiveOccurrencesAudited": false,
-            "activityPlaybackTested": false
+            "application": "Technology in Daily Life"
         },
         "rights": {
             "usageScope": "private-course-runtime",
@@ -13601,90 +13567,73 @@
         "lessonNumber": 48,
         "songIndex": 2,
         "status": "draft-until-provider-match",
-        "draftReasons": [
-            "BR availability requires human audit with an authenticated Spotify market check",
-            "exact recording/version and five occurrences require human playback audit"
-        ],
+        "draftReasons": ["Spotify availability in Brazil and audio alignment still need a listening check."],
         "song": {
-            "title": "Welcome to the Future",
-            "artist": "Brad Paisley",
-            "displayTitle": "Welcome to the Future",
-            "displayArtist": "Brad Paisley",
-            "version": "Welcome to the Future",
-            "album": null,
-            "releaseDate": "2009-06-30T00:00:00Z",
-            "durationSeconds": 353,
-            "spotifyId": "2qfGMqnRjiE4opZ4cBT65F",
-            "spotifyEmbedPlayableAtCheck": true,
-            "brAvailabilityConfirmed": false
+            "title": "Welcome to the Internet",
+            "artist": "Bo Burnham",
+            "album": "Inside",
+            "displayTitle": "Welcome to the Internet",
+            "displayArtist": "Bo Burnham",
+            "durationSeconds": 275,
+            "spotifyId": "3s44Qv8x974tm0ueLexMWN"
         },
         "lyrics": {
             "provider": "lrclib",
-            "lrclibId": 21273683,
-            "providerTrackName": "Welcome to the Future",
-            "providerArtistName": "Brad Paisley",
-            "providerDurationSeconds": 351.503673,
+            "lrclibId": 942244,
             "fallback": "lyricsovh",
             "cache": "sessionStorage",
-            "checkedAt": "2026-09-02"
+            "checkedAt": "2026-12-17"
         },
         "gaps": [
             {
                 "id": "gap-1",
-                "answer": "hallelujah",
-                "providerAnswer": "hallelujah",
+                "answer": "content",
+                "providerAnswer": "content",
                 "occurrence": 1,
                 "acceptedAnswers": [
-                    "hallelujah"
+                    "content"
                 ]
             },
             {
                 "id": "gap-2",
-                "answer": "grandpa",
-                "providerAnswer": "grandpa",
+                "answer": "need",
+                "providerAnswer": "need",
                 "occurrence": 1,
                 "acceptedAnswers": [
-                    "grandpa"
+                    "need"
                 ]
             },
             {
                 "id": "gap-3",
-                "answer": "world",
-                "providerAnswer": "world",
-                "occurrence": 2,
+                "answer": "fight",
+                "providerAnswer": "fight",
+                "occurrence": 1,
                 "acceptedAnswers": [
-                    "world"
+                    "fight"
                 ]
             },
             {
                 "id": "gap-4",
-                "answer": "thought",
-                "providerAnswer": "thought",
+                "answer": "start",
+                "providerAnswer": "start",
                 "occurrence": 1,
                 "acceptedAnswers": [
-                    "thought"
+                    "start"
                 ]
             },
             {
                 "id": "gap-5",
-                "answer": "seen",
-                "providerAnswer": "seen",
-                "occurrence": 2,
+                "answer": "little",
+                "providerAnswer": "little",
+                "occurrence": 1,
                 "acceptedAnswers": [
-                    "seen"
+                    "little"
                 ]
             }
         ],
         "pedagogy": {
             "maxAttempts": 3,
-            "application": "Welcome to the Future - Yesterday's Dreams, Today's Routine"
-        },
-        "verification": {
-            "spotifyRecordingConfirmed": false,
-            "brAvailabilityConfirmed": false,
-            "lrclibRecordingConfirmed": false,
-            "fiveOccurrencesAudited": false,
-            "activityPlaybackTested": false
+            "application": "Life Online"
         },
         "rights": {
             "usageScope": "private-course-runtime",

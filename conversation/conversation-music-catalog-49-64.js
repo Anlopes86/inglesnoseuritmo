@@ -316,6 +316,7 @@
             "displayTitle": "The Game of Love",
             "displayArtist": "Santana feat. Michelle Branch",
             "durationSeconds": 262,
+            "audioOnly": true,
             "spotifyId": "7013hAyMJjl1dd79QzbPk0"
         },
         "lyrics": {
