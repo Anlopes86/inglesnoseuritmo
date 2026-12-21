@@ -9748,7 +9748,7 @@
                 "angle": "Imagine visiting a very different future.",
                 "discussionTitle": "Funny Future Predictions",
                 "questions": [
-                    "What would you miss most if you lived underwater?",
+                    "If you could visit the year 3000, what would you do first?",
                     "What would your house look like in the year 3000?",
                     "What would you love to see if you could travel to the future?"
                 ]
