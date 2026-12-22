@@ -328,11 +328,11 @@
             "checkedAt": "2026-12-17"
         },
         "gaps": [
-            { "id": "gap-1", "answer": "lonely", "providerAnswer": "lonely", "occurrence": 1, "acceptedAnswers": ["lonely"] },
-            { "id": "gap-2", "answer": "play", "providerAnswer": "play", "occurrence": 1, "acceptedAnswers": ["play"] },
-            { "id": "gap-3", "answer": "door", "providerAnswer": "door", "occurrence": 1, "acceptedAnswers": ["door"] },
-            { "id": "gap-4", "answer": "baby", "providerAnswer": "baby", "occurrence": 1, "acceptedAnswers": ["baby"] },
-            { "id": "gap-5", "answer": "make", "providerAnswer": "make", "occurrence": 1, "acceptedAnswers": ["make"] }
+            { "id": "gap-1", "answer": "candy", "providerAnswer": "candy", "occurrence": 1, "acceptedAnswers": ["candy"] },
+            { "id": "gap-2", "answer": "telling", "providerAnswer": "telling", "occurrence": 1, "acceptedAnswers": ["telling"] },
+            { "id": "gap-3", "answer": "make", "providerAnswer": "make", "occurrence": 1, "acceptedAnswers": ["make"] },
+            { "id": "gap-4", "answer": "lonely", "providerAnswer": "lonely", "occurrence": 1, "acceptedAnswers": ["lonely"] },
+            { "id": "gap-5", "answer": "play", "providerAnswer": "play", "occurrence": 1, "acceptedAnswers": ["play"] }
         ],
         "pedagogy": {
             "maxAttempts": 3,
