@@ -317,7 +317,7 @@
         ${practiceSlide()}
         ${speakingSlide()}
         ${homeworkSlide()}
-        <section class="slide" data-slide-kind="closing"><div class="text-center flex flex-col items-center justify-center h-full"><i class="fas ${escapeHtml(lesson.icon)} ${accentText} text-7xl mb-6" aria-hidden="true"></i><h2 class="text-5xl font-bold mb-4 text-gray-100">Well Done!</h2><p class="text-3xl italic text-gray-400 max-w-3xl mx-auto border-t border-gray-700 pt-8 mt-4">“${escapeHtml(lesson.closing)}”</p><div class="pt-8"><button type="button" id="finish-lesson-btn-main" class="${accentBg} ${accentHover} text-white text-2xl font-bold py-4 px-12 rounded-full transition shadow-lg">Finish lesson <i class="fas fa-check-circle ml-2" aria-hidden="true"></i></button></div></div></section>`;
+        <section class="slide" data-slide-kind="closing"><div class="text-center flex flex-col items-center justify-center h-full"><i class="fas ${escapeHtml(lesson.icon)} ${accentText} text-7xl mb-6" aria-hidden="true"></i><h2 class="text-5xl font-bold mb-4 text-gray-100">Well Done!</h2><p class="text-3xl italic text-gray-400 max-w-3xl mx-auto border-t border-gray-700 pt-8 mt-4">“${escapeHtml(lesson.closing)}”</p>${lesson.closingAuthor ? `<p class="text-lg text-gray-400 mt-3">— ${escapeHtml(lesson.closingAuthor)}</p>` : ''}<div class="pt-8"><button type="button" id="finish-lesson-btn-main" class="${accentBg} ${accentHover} text-white text-2xl font-bold py-4 px-12 rounded-full transition shadow-lg">Finish lesson <i class="fas fa-check-circle ml-2" aria-hidden="true"></i></button></div></div></section>`;
 
     const slides = Array.from(document.querySelectorAll('.slide'));
     lesson.contexts.forEach((block, index) => {

@@ -171,7 +171,8 @@
             ],
             speaking: { title: 'Game Night Stories', icon: 'fa-dice', instruction: 'Pick a question that makes you think of a game you’ve actually played.', prompts: ['What game do you usually play with friends or family?', 'Have you ever tried an escape room? What was it like?', 'Which game rule do people often misunderstand?', 'Do you prefer games based on luck, skill, or conversation?'], support: ['Players take turns…', 'The goal is to…', 'The clue suggests…', 'This keeps a level playing field because…'] },
             homework: ['Explain the rules of a game you know well to a new player.', 'Describe a puzzle or escape-room experience and how you approached it.', 'Review a game by comparing fun, fairness, strategy, and replay value.'],
-            closing: 'A good game gives every player a reason to think, react, and talk.'
+            closing: 'We don’t stop playing because we grow old; we grow old because we stop playing.',
+            closingAuthor: 'Often attributed to George Bernard Shaw'
         }),
 
         51: lesson({
