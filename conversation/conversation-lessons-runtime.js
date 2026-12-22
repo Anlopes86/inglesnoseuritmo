@@ -71,6 +71,10 @@
         const player = playerAvailable
             ? `<iframe title="Play ${escapeHtml(display.title)} by ${escapeHtml(display.artist)} on Spotify" style="border-radius:12px" src="https://open.spotify.com/embed/track/${spotifyId}" width="100%" height="${playerHeight}" frameborder="0" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>`
             : '';
+        const audioLink = display.entry?.song?.audioLink;
+        const listeningLink = playerAvailable && /^https:\/\/www\.youtube\.com\/watch\?v=[A-Za-z0-9_-]{11}$/.test(audioLink || '')
+            ? `<div class="flex flex-wrap gap-4 mt-2 text-sm"><a class="underline" href="https://open.spotify.com/track/${spotifyId}" target="_blank" rel="noopener noreferrer">Open full track on Spotify</a><a class="underline" href="${escapeHtml(audioLink)}" target="_blank" rel="noopener noreferrer">Listen to the official audio on YouTube</a></div>`
+            : '';
         const activity = available
             ? `<div class="conversation-music-cloze" data-conversation-music-cloze data-lesson-number="${lessonNumber}" data-song-index="${index}" data-publication-status="${escapeHtml(display.entry.status)}" data-music-state="idle"><div class="conversation-cloze-skeleton" aria-hidden="true"></div><p class="conversation-cloze-status">The lyrics activity will load when this slide opens.</p></div>`
             : display.entry?.status === 'metadata-only'
@@ -80,7 +84,7 @@
             <section class="slide" data-slide-kind="music" data-song-index="${index}">
                 <h2 class="text-4xl font-bold mb-4 text-center ${accentText}"><i class="fas fa-music text-${color}-400" aria-hidden="true"></i> Song ${index + 1}: ${escapeHtml(display.title)} <span class="text-xl text-gray-400">— ${escapeHtml(display.artist)}</span></h2>
                 <div class="bg-gray-800 p-6 rounded-2xl shadow-lg max-w-4xl mx-auto">
-                    ${player ? `<div class="mb-4 rounded-xl overflow-hidden">${player}</div>` : ''}
+                    ${player ? `<div class="mb-4 rounded-xl overflow-hidden">${player}${listeningLink}</div>` : ''}
                     ${song.angle ? `<div class="mb-4 bg-${color}-900/30 p-4 rounded-lg border border-${color}-500/30"><p class="text-sm italic"><i class="fas fa-headphones mr-2 text-${color}-300" aria-hidden="true"></i>${escapeHtml(song.angle)}</p></div>` : ''}
                     ${activity}
                 </div>

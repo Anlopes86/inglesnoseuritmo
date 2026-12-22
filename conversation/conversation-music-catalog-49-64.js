@@ -315,13 +315,14 @@
             "album": "Shaman",
             "displayTitle": "The Game of Love",
             "displayArtist": "Santana feat. Michelle Branch",
-            "durationSeconds": 262,
+            "durationSeconds": 255,
             "audioOnly": true,
-            "spotifyId": "7013hAyMJjl1dd79QzbPk0"
+            "audioLink": "https://www.youtube.com/watch?v=5cJF6tQk1PY",
+            "spotifyId": "41IShViF79gmulEkIHAjcb"
         },
         "lyrics": {
             "provider": "lrclib",
-            "lrclibId": 1856668,
+            "lrclibId": 3814339,
             "fallback": "lyricsovh",
             "cache": "sessionStorage",
             "checkedAt": "2026-12-17"
