@@ -9280,203 +9280,446 @@
     },
     "46": {
         "lessonNumber": 46,
-        "title": "Weird Inventions and Crazy Ideas",
-        "icon": "fa-comments",
-        "accent": "rose",
-        "warmupTitle": "Warm-up: Weird Inventions and Crazy Ideas",
-        "warmupIntro": "Let's explore the thin line between brilliant innovation and complete madness.",
+        "title": "Weird Inventions & Crazy Ideas",
+        "icon": "fa-lightbulb",
+        "accent": "cyan",
+        "inventionsLab": true,
+        "warmupTitle": "Things That Should Exist",
+        "warmupIntro": "Erase three daily annoyances forever. Which one goes first?",
         "warmups": [
-            "Let's explore the thin line between brilliant innovation and complete madness. What makes an idea 'great'?",
-            "What is the most useless invention you have ever seen or heard of?",
-            "Do you think the best inventions come from careful planning or by complete accident?",
-            "If you could invent a machine to do one boring task for you every day, what would it be?",
-            "Have you ever had a 'crazy' idea that failed miserably but was fun to try?"
+            "What do you hate doing every day?",
+            "What’s the most ridiculous thing you’ve seen for sale online?",
+            "If you could add one feature to your phone, what would it be?",
+            "Which gadget from a movie or video game would you love to have in real life?",
+            "If you had a personal robot for 24 hours, what would you make it do?"
+        ],
+        "annoyances": [
+            "Waking up early",
+            "Doing the dishes",
+            "Waiting in line",
+            "Running out of battery",
+            "Getting stuck in traffic",
+            "Deciding what to eat",
+            "Folding clothes",
+            "Long voice messages"
         ],
         "expressions": [
             {
-                "term": "To reinvent the wheel",
-                "meaning": "To waste time creating something that already exists and works well.",
-                "example": "The team reused the proven checkout system instead of reinventing the wheel.",
-                "practice": "The team reused the proven checkout system instead of _____ the _____. → {gap}"
-            },
-            {
                 "term": "A lightbulb moment",
-                "meaning": "A moment of sudden inspiration, revelation, or recognition.",
-                "example": "A lightbulb moment came when we watched a child struggle with the package.",
-                "practice": "A _____ _____ came when we watched a child struggle with the package. → {gap}"
+                "meaning": "A moment when you suddenly think of a solution.",
+                "example": "I had a lightbulb moment while chasing my alarm clock.",
+                "practice": "I was staring at a sink full of dirty dishes when I had {gap}. What if plates could clean themselves?"
             },
             {
                 "term": "Back to the drawing board",
-                "meaning": "To start over because a previous attempt has failed.",
-                "example": "The first prototype leaked, so it was back to the drawing board.",
-                "practice": "The first prototype leaked, so it was _____ to the _____ _____. → {gap}"
-            },
-            {
-                "term": "To dream up an idea",
-                "meaning": "To invent an imaginative or unusual idea.",
-                "example": "We dreamed up an idea for an umbrella stand that sends a reminder before you leave.",
-                "practice": "We _____ up an _____ for an umbrella stand that sends a reminder before you leave. → {gap}"
-            },
-            {
-                "term": "To break new ground",
-                "meaning": "To do something innovative that has not been done before.",
-                "example": "The low-cost water filter could break new ground in emergency response.",
-                "practice": "The low-cost water filter could _____ _____ _____ in emergency response. → {gap}"
+                "meaning": "Time to start again because the first idea failed.",
+                "example": "My robot threw dinner in the trash. Back to the drawing board!",
+                "practice": "Our waterproof shoes filled up with water. It’s {gap} for us!"
             },
             {
                 "term": "To get the hang of it",
-                "meaning": "To learn how to do or use something that is initially difficult.",
-                "example": "After two guided attempts, my grandmother got the hang of the video-call app.",
-                "practice": "After two guided attempts, my grandmother got the _____ of the video-call app. → {gap}"
+                "meaning": "To learn how to do something tricky.",
+                "example": "It took me a week to get the hang of my new phone.",
+                "practice": "The controls on this flying car look tricky, but I’m starting {gap}."
+            },
+            {
+                "term": "To reinvent the wheel",
+                "meaning": "To spend time solving a problem that already has a good solution.",
+                "example": "We have a calendar app. No need to reinvent the wheel.",
+                "practice": "Why build another calculator app? There’s no reason {gap}."
+            },
+            {
+                "term": "To come up with something",
+                "meaning": "To think of an idea, plan or solution.",
+                "example": "We need to come up with something people will actually buy.",
+                "practice": "Our pitch starts in ten minutes. We need {gap} better than a talking spoon."
+            },
+            {
+                "term": "A game changer",
+                "meaning": "Something that makes a big difference to how you do things.",
+                "example": "Noise-canceling headphones were a game changer for me.",
+                "practice": "A device that taught me a language overnight would be {gap}."
             }
         ],
         "songs": [
             {
-                "title": "Weird Science",
-                "artist": "Oingo Boingo",
-                "sourceEmbed": "https://open.spotify.com/embed/track/6as4X4jimNZPiGad46NejJ",
-                "spotifyId": "6as4X4jimNZPiGad46NejJ",
-                "angle": "Theme: movie-style experiments, impossible inventions, and the comic chaos of a fantasy laboratory.",
-                "discussionTitle": "Weird Science - Welcome to the Fantasy Lab",
+                "title": "The Lazy Song",
+                "artist": "Bruno Mars",
+                "sourceEmbed": "https://open.spotify.com/embed/track/386RUes7n1uM1yfzgeUuwp",
+                "spotifyId": "386RUes7n1uM1yfzgeUuwp",
+                "angle": "What would you cancel first if you could take the whole day off?",
+                "discussionTitle": "Is Laziness the Mother of Invention?",
                 "questions": [
-                    "Which strange invention from a film would you test in real life?",
-                    "How do fictional laboratories shape trust and fear around science?",
-                    "When does an absurd prototype reveal a serious unmet need?",
-                    "Hot take: an invention that makes people curious has value even before it becomes useful. Do you agree?"
+                    "What’s the laziest thing you’ve ever done?",
+                    "Have you ever ordered food with a full fridge at home?",
+                    "Which chore would you happily pay someone else to do?",
+                    "Does being lazy ever make you more creative?"
                 ]
             },
             {
-                "title": "The Future Soon",
-                "artist": "Jonathan Coulton",
-                "sourceEmbed": "https://open.spotify.com/embed/track/2chEZfdAqJvlw9dM3hAU6p",
-                "spotifyId": "2chEZfdAqJvlw9dM3hAU6p",
-                "angle": "Theme: an awkward present transformed into a funny daydream about robots, reinvention, and future technology.",
-                "discussionTitle": "The Future Soon - A Very Personal Tech Wishlist",
+                "title": "Harder, Better, Faster, Stronger",
+                "artist": "Daft Punk",
+                "sourceEmbed": "https://open.spotify.com/embed/track/3v7KM7bDxBOT1b0vO4Uwra",
+                "spotifyId": "3v7KM7bDxBOT1b0vO4Uwra",
+                "angle": "Breakers Break Remix · Listen for the repeated actions. Which part of your day would you like to speed up?",
+                "discussionTitle": "Upgrade Yourself",
                 "questions": [
-                    "Which prediction about your future once felt certain but now seems unlikely?",
-                    "Why do technology stories often focus on lonely inventors?",
-                    "Should inventors describe social consequences before a product works?",
-                    "Hot take: optimism about technology is irresponsible without a plan for failure. What do you think?"
+                    "If you could upgrade one part of your brain, what would you improve?",
+                    "What skill would you love to download in ten seconds?",
+                    "Which decision would you trust a robot to make for you?",
+                    "Would you rather be twice as smart or twice as confident?"
                 ]
             },
             {
-                "title": "Cars",
-                "artist": "Gary Numan",
-                "sourceEmbed": "https://open.spotify.com/embed/track/3CKLPDN1AIOYa7QPpy6oDH",
-                "spotifyId": "3CKLPDN1AIOYa7QPpy6oDH",
-                "angle": "Theme: the car as a private bubble—a piece of technology that can offer both comfort and distance.",
-                "discussionTitle": "Cars - Technology as a Private Bubble",
+                "title": "Virtual Insanity",
+                "artist": "Jamiroquai",
+                "sourceEmbed": "https://open.spotify.com/embed/track/3ujtAhqrF7YT0rS29Tmq3j",
+                "spotifyId": "3ujtAhqrF7YT0rS29Tmq3j",
+                "angle": "Live in Verona, 2002 · What sounds exciting about the future? What sounds a little scary?",
+                "discussionTitle": "The Future Is Getting Weird",
                 "questions": [
-                    "Which everyday machine do you use without noticing its design?",
-                    "How did cars change cities beyond the act of transportation?",
-                    "Should autonomous machines imitate human behavior or be visibly different?",
-                    "Hot take: the best future invention may be a system that helps people own fewer devices. Do you agree?"
+                    "Which device would have looked like magic to you ten years ago?",
+                    "What do you miss about spending time away from screens?",
+                    "Which technology would you refuse to use even if it were free?",
+                    "What would make you trade your phone for a simpler one?"
                 ]
             }
+        ],
+        "habits": [
+            "I’ve texted someone in the same house.",
+            "I’ve watched a terrible show because the remote was too far away.",
+            "I’ve ordered delivery from a place within walking distance.",
+            "I’ve taken the elevator up one floor.",
+            "I’ve slept in the clothes I planned to wear the next day.",
+            "I’ve left clothes on a chair for a whole week.",
+            "I’ve used my phone’s flashlight to look for my phone.",
+            "I’ve hit snooze more than five times."
+        ],
+        "profiles": [
+            "Suspiciously Productive",
+            "Perfectly Normal",
+            "Professional Relaxer",
+            "CEO of Doing Nothing"
         ],
         "contexts": [
             {
-                "title": "The Self-Stirring Soup Bowl",
-                "kicker": "Test whether a strange invention solves a real problem.",
-                "intro": "An inventor proposes a battery-powered bowl for people with limited hand movement but markets it as a novelty.",
-                "prompt": "How should the product be tested and described before launch?",
+                "title": "Genius or Ridiculous?",
+                "icon": "fa-lightbulb",
+                "kicker": "Real or fake?",
+                "intro": "Guess which products people actually made. Then decide if you’d use one.",
+                "prompt": "Which invention deserves a second chance?",
                 "cards": [
                     {
-                        "title": "User",
-                        "text": "Co-design with people who have the relevant need."
+                        "title": "Would you buy one?"
                     },
                     {
-                        "title": "Function",
-                        "text": "Compare it with simpler tools."
+                        "title": "How much would you pay?"
                     },
                     {
-                        "title": "Safety",
-                        "text": "Test heat, cleaning, and battery failure."
+                        "title": "Who needs this most?"
                     },
                     {
-                        "title": "Message",
-                        "text": "Market usefulness without mocking disability."
+                        "title": "What could go wrong?"
                     }
                 ],
-                "icon": "fa-lightbulb"
+                "products": [
+                    {
+                        "title": "Pizza scissors",
+                        "text": "Cut a slice and serve it with the same tool.",
+                        "real": true,
+                        "reveal": "Dreamfarm makes a pair called Scizza. You can lift the slice with the blades.",
+                        "source": "Dreamfarm",
+                        "url": "https://us.dreamfarm.com/scizza/"
+                    },
+                    {
+                        "title": "The runaway alarm clock",
+                        "text": "Hit snooze and your alarm rolls away. You have to chase it.",
+                        "real": true,
+                        "reveal": "Clocky has two wheels and can jump off a bedside table.",
+                        "source": "Clocky",
+                        "url": "https://clocky.com/products/clocky/"
+                    },
+                    {
+                        "title": "The sleeping hoodie",
+                        "text": "Pull up the hood and inflate a neck pillow for a nap.",
+                        "real": true,
+                        "reveal": "HoodiePillow combines a hood with an inflatable travel pillow.",
+                        "source": "HoodiePillow",
+                        "url": "https://www.hoodiepillow.com/products/travel-hoodiepillow"
+                    },
+                    {
+                        "title": "The anti-texting phone",
+                        "text": "It knows who your ex is and asks three times before you can text them.",
+                        "real": false,
+                        "reveal": "We made up this phone. What would its final warning say?"
+                    },
+                    {
+                        "title": "GPS shoes",
+                        "text": "Your left or right shoe vibrates to tell you which way to turn.",
+                        "real": true,
+                        "reveal": "Lechal made footwear that guides you with vibrations.",
+                        "source": "Guinness World Records",
+                        "url": "https://www.guinnessworldrecords.com/world-records/397835-first-haptic-shoes"
+                    },
+                    {
+                        "title": "The excuse generator",
+                        "text": "Press a button when you’re late. It invents an excuse your friends will believe every time.",
+                        "real": false,
+                        "reveal": "Our imaginary gadget guarantees a convincing excuse. What would it say today?"
+                    },
+                    {
+                        "title": "The hands-free burger holder",
+                        "text": "A fast-food chain gave customers a neck harness so they could eat a burger without using their hands.",
+                        "real": false,
+                        "reveal": "The video was real. The giveaway was a joke, according to Burger King.",
+                        "source": "Campaign coverage",
+                        "url": "https://www.foxnews.com/food-drink/hands-free-whopper-holder-a-joke-burger-king-says"
+                    },
+                    {
+                        "title": "The memory search bar",
+                        "text": "Type a word and replay any moment from your past in full detail.",
+                        "real": false,
+                        "reveal": "This one is science fiction. What would you search for first?"
+                    }
+                ]
             },
             {
-                "title": "Umbrellas for Delivery Drones",
-                "kicker": "Move a wild idea toward a responsible prototype.",
-                "intro": "A startup wants tiny umbrellas to keep packages dry under delivery drones in tropical storms.",
-                "prompt": "Which experiment would reveal quickly whether the idea is clever or impractical?",
+                "title": "Would You Let AI Do This?",
+                "icon": "fa-robot",
+                "kicker": "Your rules",
+                "intro": "Give each task a yes, a maybe or a no. Tell your teacher where you draw the line.",
+                "prompt": "Which decision would you always keep for yourself?",
                 "cards": [
                     {
-                        "title": "Weather",
-                        "text": "Define the wind and rain conditions."
+                        "title": "What’s the weirdest thing you’ve ever asked an AI?"
                     },
                     {
-                        "title": "Weight",
-                        "text": "Measure the effect on flight and battery."
+                        "title": "Have you used AI to write a message to someone?"
                     },
                     {
-                        "title": "Package",
-                        "text": "Compare waterproof packaging as an alternative."
+                        "title": "How would you feel about an AI-written birthday message?"
                     },
                     {
-                        "title": "Trial",
-                        "text": "Test away from people and traffic."
+                        "title": "If your AI assistant could complain about you, what would it say?"
                     }
                 ],
-                "icon": "fa-helicopter"
+                "tasks": [
+                    "Choose your outfit every morning",
+                    "Reply to your WhatsApp messages",
+                    "Pick your next vacation destination",
+                    "Manage your entire salary",
+                    "Choose who you should date",
+                    "Attend boring meetings for you",
+                    "Decide what you should study",
+                    "Analyze your personality from your search history",
+                    "Remove people it thinks are bad for you from your contacts",
+                    "Send a digital copy of you to work"
+                ]
             }
+        ],
+        "upgrades": [
+            {
+                "name": "Speak every language fluently",
+                "price": 600,
+                "effect": "You can only speak in a whisper.",
+                "icon": "language"
+            },
+            {
+                "name": "Never feel tired again",
+                "price": 500,
+                "effect": "You can never drink coffee again.",
+                "icon": "bolt"
+            },
+            {
+                "name": "Have a perfect memory",
+                "price": 450,
+                "effect": "You remember every embarrassing moment in perfect detail.",
+                "icon": "brain"
+            },
+            {
+                "name": "Never feel nervous in public",
+                "price": 300,
+                "effect": "You say exactly what you think, even on a first date.",
+                "icon": "microphone"
+            },
+            {
+                "name": "Fall asleep instantly",
+                "price": 200,
+                "effect": "It also works during boring conversations.",
+                "icon": "moon"
+            },
+            {
+                "name": "Eat anything without gaining weight",
+                "price": 400,
+                "effect": "Everything tastes a little like broccoli.",
+                "icon": "burger"
+            },
+            {
+                "name": "Play any instrument instantly",
+                "price": 350,
+                "effect": "You can only play songs from the 1980s.",
+                "icon": "guitar"
+            },
+            {
+                "name": "Always wake up in a good mood",
+                "price": 150,
+                "effect": "You wake up at 5 a.m. every single day.",
+                "icon": "sun"
+            },
+            {
+                "name": "Never procrastinate again",
+                "price": 300,
+                "effect": "You can’t relax until everything is finished.",
+                "icon": "check-double"
+            },
+            {
+                "name": "Remember everyone’s name",
+                "price": 100,
+                "effect": "You forget where you put your keys every day.",
+                "icon": "address-book"
+            }
+        ],
+        "storeQuestions": [
+            "Why did you pick these upgrades?",
+            "Which one was too expensive?",
+            "Which would change your life the most?",
+            "Would you spend your own money on any of them?"
+        ],
+        "dilemmas": [
+            [
+                "Travel",
+                "Have a flying car",
+                "Teleport once a week",
+                "Where would you go first?"
+            ],
+            [
+                "Social media",
+                "Know who visits your profile",
+                "Know what people say about you when you’re away",
+                "Would you really want to know every detail?"
+            ],
+            [
+                "Money",
+                "Get a robot that earns you $2,000 a month",
+                "Get $100,000 today",
+                "What would you do with the money?"
+            ],
+            [
+                "Trust",
+                "Know when anyone is lying",
+                "Make everyone believe whatever you say",
+                "What rule would you set for yourself?"
+            ],
+            [
+                "Time",
+                "Pause time for one hour a day",
+                "Rewind ten minutes whenever you want",
+                "What moment from yesterday would you change?"
+            ],
+            [
+                "Entertainment",
+                "Spend a day inside any video game",
+                "Spend a day inside any movie",
+                "Which world would you visit and how would you survive?"
+            ],
+            [
+                "English",
+                "Speak perfect English but forget every other language",
+                "Speak five languages at an intermediate level",
+                "Which conversation would be hardest to give up?"
+            ]
         ],
         "practice": [
             {
-                "text": "The team reused the proven checkout system instead of _____ the _____. → {gap}",
-                "answer": "To reinvent the wheel"
-            },
-            {
-                "text": "A _____ _____ came when we watched a child struggle with the package. → {gap}",
+                "text": "I was staring at a sink full of dirty dishes when I had {gap}. What if plates could clean themselves?",
                 "answer": "A lightbulb moment"
             },
             {
-                "text": "The first prototype leaked, so it was _____ to the _____ _____. → {gap}",
+                "text": "Our waterproof shoes filled up with water. It’s {gap} for us!",
                 "answer": "Back to the drawing board"
             },
             {
-                "text": "We _____ up an _____ for an umbrella stand that sends a reminder before you leave. → {gap}",
-                "answer": "To dream up an idea"
-            },
-            {
-                "text": "The low-cost water filter could _____ _____ _____ in emergency response. → {gap}",
-                "answer": "To break new ground"
-            },
-            {
-                "text": "After two guided attempts, my grandmother got the _____ of the video-call app. → {gap}",
+                "text": "The controls on this flying car look tricky, but I’m starting {gap}.",
                 "answer": "To get the hang of it"
+            },
+            {
+                "text": "Why build another calculator app? There’s no reason {gap}.",
+                "answer": "To reinvent the wheel"
+            },
+            {
+                "text": "Our pitch starts in ten minutes. We need {gap} better than a talking spoon.",
+                "answer": "To come up with something"
+            },
+            {
+                "text": "A device that taught me a language overnight would be {gap}.",
+                "answer": "A game changer"
             }
         ],
         "speaking": {
-            "title": "Speak: Weird Inventions and Crazy Ideas",
+            "title": "Shark Tank · Sell Me This!",
             "icon": "fa-microphone-lines",
+            "instruction": "You’re the inventor. Your teacher has the money. Can you make a deal?",
             "prompts": [
-                "Pitch a strange invention by naming a real user and problem?",
-                "Which simple alternative must it outperform?",
-                "What is the cheapest safe prototype?",
-                "Which failed result would tell you to abandon the idea?"
+                "What’s your product called?",
+                "What problem does it solve?",
+                "How does it work?",
+                "How much does it cost, and why should I invest?"
             ],
             "support": [
-                "To reinvent the wheel",
-                "A lightbulb moment",
-                "Back to the drawing board",
-                "To dream up an idea"
+                "Have you ever had a problem with…?",
+                "That’s why I came up with…",
+                "My product is designed for…",
+                "What makes it special is…",
+                "This could be a game changer because…",
+                "I’m asking for $50,000 for 10% of my company."
+            ],
+            "objects": [
+                "A toothbrush",
+                "A refrigerator",
+                "A pair of shoes",
+                "A pillow",
+                "A mirror",
+                "A backpack",
+                "A toilet",
+                "A coffee machine"
+            ],
+            "abilities": [
+                "can talk",
+                "can read minds",
+                "can predict the future",
+                "can give advice",
+                "can detect lies",
+                "can turn invisible",
+                "can connect to social media",
+                "can teleport"
+            ],
+            "audiences": [
+                "lazy people",
+                "university students",
+                "gym lovers",
+                "gamers",
+                "influencers",
+                "travelers",
+                "millionaires",
+                "people who hate mornings"
+            ],
+            "problems": [
+                "It only works on Tuesdays.",
+                "A rival sells the same product for half the price.",
+                "Your invention has become a meme.",
+                "It needs charging every ten minutes.",
+                "It refuses to work on weekends.",
+                "A famous influencer just gave it one star."
             ]
         },
-        "homework": {
-            "task": "Describe an invention that addresses a real daily problem in 100-150 words. Identify the user, the problem, and a simple way to test the idea.",
-            "model": "To waste time creating something that already exists and works well. \"We don't need a new way to organize files; let's not reinvent the wheel. A moment of sudden inspiration, revelation, or recognition. \"I was in the shower when I had a lightbulb moment for my new business idea.",
-            "requiredExpressions": [
-                "To reinvent the wheel",
-                "A lightbulb moment"
-            ]
-        },
-        "closing": "\"If at first the idea is not absurd, then there is no hope for it.\"",
+        "homeworkInstruction": "Pick one challenge for our next class.",
+        "homework": [
+            "My favorite invention · What invention could you never give up? Describe a day without it and one change you’d make to improve it.",
+            "The weirdest product online · Bring a picture of an unusual product. What does it do, how much does it cost and would you actually buy it?",
+            "Your own commercial · Record a 30–60 second audio or video ad for a ridiculous invention. Give it a name, a price and a catchy slogan. Try to win your teacher over!"
+        ],
+        "homeworkFooter": "Use at least two expressions from today’s lesson.",
+        "closing": "Every great invention started with someone saying, ‘Okay, hear me out…’",
         "migration": {
             "source": "licao-46.html",
             "sourceSlides": 13,

@@ -12846,78 +12846,77 @@
             "exact recording/version and five occurrences require human playback audit"
         ],
         "song": {
-            "title": "Weird Science",
-            "artist": "Oingo Boingo",
-            "displayTitle": "Weird Science",
-            "displayArtist": "Oingo Boingo",
-            "version": "Weird Science",
-            "album": null,
-            "releaseDate": "2019-09-27T00:00:00Z",
-            "durationSeconds": 372,
-            "spotifyId": "6as4X4jimNZPiGad46NejJ",
+            "title": "The Lazy Song",
+            "artist": "Bruno Mars",
+            "displayTitle": "The Lazy Song",
+            "displayArtist": "Bruno Mars",
+            "version": "The Lazy Song",
+            "album": "Doo-Wops & Hooligans",
+            "durationSeconds": 189,
+            "spotifyId": "386RUes7n1uM1yfzgeUuwp",
             "spotifyEmbedPlayableAtCheck": true,
             "brAvailabilityConfirmed": false
         },
         "lyrics": {
             "provider": "lrclib",
-            "lrclibId": 37286998,
-            "providerTrackName": "Weird Science",
-            "providerArtistName": "Oingo Boingo",
-            "providerDurationSeconds": 370,
+            "lrclibId": 5845881,
+            "providerTrackName": "The Lazy Song",
+            "providerArtistName": "Bruno Mars",
+            "providerDurationSeconds": 190,
             "fallback": "lyricsovh",
             "cache": "sessionStorage",
-            "checkedAt": "2026-09-02"
+            "checkedAt": "2026-12-23"
         },
         "gaps": [
             {
                 "id": "gap-1",
-                "answer": "flesh",
-                "providerAnswer": "flesh",
+                "answer": "bed",
+                "providerAnswer": "bed",
                 "occurrence": 1,
                 "acceptedAnswers": [
-                    "flesh"
+                    "bed"
                 ]
             },
             {
                 "id": "gap-2",
-                "answer": "makin",
-                "providerAnswer": "makin",
-                "occurrence": 4,
+                "answer": "phone",
+                "providerAnswer": "phone",
+                "occurrence": 1,
                 "acceptedAnswers": [
-                    "makin"
+                    "phone"
                 ]
             },
             {
                 "id": "gap-3",
-                "answer": "hesitation",
-                "providerAnswer": "hesitation",
-                "occurrence": 2,
+                "answer": "couch",
+                "providerAnswer": "couch",
+                "occurrence": 1,
                 "acceptedAnswers": [
-                    "hesitation"
+                    "couch"
                 ]
             },
             {
                 "id": "gap-4",
-                "answer": "intentions",
-                "providerAnswer": "intentions",
-                "occurrence": 2,
+                "answer": "college",
+                "providerAnswer": "college",
+                "occurrence": 1,
                 "acceptedAnswers": [
-                    "intentions"
+                    "college"
                 ]
             },
             {
                 "id": "gap-5",
-                "answer": "blood",
-                "providerAnswer": "blood",
-                "occurrence": 5,
+                "answer": "hair",
+                "providerAnswer": "hair",
+                "occurrence": 1,
                 "acceptedAnswers": [
-                    "blood"
+                    "hair"
                 ]
             }
         ],
         "pedagogy": {
             "maxAttempts": 3,
-            "application": "Weird Science - Welcome to the Fantasy Lab"
+            "application": "Is Laziness the Mother of Invention?"
         },
         "verification": {
             "spotifyRecordingConfirmed": false,
@@ -12941,78 +12940,77 @@
             "exact recording/version and five occurrences require human playback audit"
         ],
         "song": {
-            "title": "The Future Soon",
-            "artist": "Jonathan Coulton",
-            "displayTitle": "The Future Soon",
-            "displayArtist": "Jonathan Coulton",
-            "version": "The Future Soon",
-            "album": null,
-            "releaseDate": "2008-01-01T00:00:00Z",
-            "durationSeconds": 230,
-            "spotifyId": "2chEZfdAqJvlw9dM3hAU6p",
+            "title": "Harder, Better, Faster, Stronger - Breakers Break Remix",
+            "artist": "Daft Punk",
+            "displayTitle": "Harder, Better, Faster, Stronger",
+            "displayArtist": "Daft Punk",
+            "version": "Harder, Better, Faster, Stronger - Breakers Break Remix",
+            "album": "Harder, Better, Faster, Stronger",
+            "durationSeconds": 279,
+            "spotifyId": "3v7KM7bDxBOT1b0vO4Uwra",
             "spotifyEmbedPlayableAtCheck": true,
             "brAvailabilityConfirmed": false
         },
         "lyrics": {
             "provider": "lrclib",
-            "lrclibId": 22812545,
-            "providerTrackName": "The Future Soon",
-            "providerArtistName": "Jonathan Coulton",
-            "providerDurationSeconds": 228.858776,
+            "lrclibId": 22110018,
+            "providerTrackName": "Harder, Better, Faster, Stronger  (Breakers Break Remix)",
+            "providerArtistName": "Daft Punk",
+            "providerDurationSeconds": 278.726531,
             "fallback": "lyricsovh",
             "cache": "sessionStorage",
-            "checkedAt": "2026-09-02"
+            "checkedAt": "2026-12-23"
         },
         "gaps": [
             {
                 "id": "gap-1",
-                "answer": "space",
-                "providerAnswer": "space",
+                "answer": "make",
+                "providerAnswer": "make",
                 "occurrence": 1,
                 "acceptedAnswers": [
-                    "space"
+                    "make"
                 ]
             },
             {
                 "id": "gap-2",
-                "answer": "breaking",
-                "providerAnswer": "breaking",
-                "occurrence": 1,
+                "answer": "more",
+                "providerAnswer": "more",
+                "occurrence": 2,
                 "acceptedAnswers": [
-                    "breaking"
+                    "more"
                 ]
             },
             {
                 "id": "gap-3",
-                "answer": "always",
-                "providerAnswer": "always",
-                "occurrence": 2,
+                "answer": "after",
+                "providerAnswer": "after",
+                "occurrence": 3,
                 "acceptedAnswers": [
-                    "always"
+                    "after"
                 ]
             },
             {
                 "id": "gap-4",
-                "answer": "alone",
-                "providerAnswer": "alone",
-                "occurrence": 2,
+                "answer": "work",
+                "providerAnswer": "work",
+                "occurrence": 12,
                 "acceptedAnswers": [
-                    "alone"
+                    "work"
                 ]
             },
             {
                 "id": "gap-5",
-                "answer": "engineered",
-                "providerAnswer": "engineered",
-                "occurrence": 3,
+                "answer": "over",
+                "providerAnswer": "over",
+                "occurrence": 9,
                 "acceptedAnswers": [
-                    "engineered"
+                    "over"
                 ]
             }
         ],
         "pedagogy": {
             "maxAttempts": 3,
-            "application": "The Future Soon - A Very Personal Tech Wishlist"
+            "application": "Upgrade Yourself"
         },
         "verification": {
             "spotifyRecordingConfirmed": false,
@@ -13036,78 +13034,77 @@
             "exact recording/version and five occurrences require human playback audit"
         ],
         "song": {
-            "title": "Cars",
-            "artist": "Gary Numan",
-            "displayTitle": "Cars",
-            "displayArtist": "Gary Numan",
-            "version": "Cars",
-            "album": null,
-            "releaseDate": "1981-04-01T00:00:00Z",
-            "durationSeconds": 235,
-            "spotifyId": "3CKLPDN1AIOYa7QPpy6oDH",
+            "title": "Virtual Insanity - Live at the Verona Amphitheatre, Italy, 2002",
+            "artist": "Jamiroquai",
+            "displayTitle": "Virtual Insanity",
+            "displayArtist": "Jamiroquai",
+            "version": "Virtual Insanity - Live at the Verona Amphitheatre, Italy, 2002",
+            "album": "Travelling Without Moving",
+            "durationSeconds": 331,
+            "spotifyId": "3ujtAhqrF7YT0rS29Tmq3j",
             "spotifyEmbedPlayableAtCheck": true,
             "brAvailabilityConfirmed": false
         },
         "lyrics": {
             "provider": "lrclib",
-            "lrclibId": 37533811,
-            "providerTrackName": "Cars",
-            "providerArtistName": "Gary Numan",
-            "providerDurationSeconds": 237,
+            "lrclibId": 2302198,
+            "providerTrackName": "Virtual Insanity - Live at the Verona Amphitheatre, Italy, 2002",
+            "providerArtistName": "Jamiroquai",
+            "providerDurationSeconds": 331,
             "fallback": "lyricsovh",
             "cache": "sessionStorage",
-            "checkedAt": "2026-09-02"
+            "checkedAt": "2026-12-23"
         },
         "gaps": [
             {
                 "id": "gap-1",
-                "answer": "live",
-                "providerAnswer": "live",
+                "answer": "small",
+                "providerAnswer": "small",
                 "occurrence": 1,
                 "acceptedAnswers": [
-                    "live"
+                    "small"
                 ]
             },
             {
                 "id": "gap-2",
-                "answer": "receive",
-                "providerAnswer": "receive",
+                "answer": "love",
+                "providerAnswer": "love",
                 "occurrence": 1,
                 "acceptedAnswers": [
-                    "receive"
+                    "love"
                 ]
             },
             {
                 "id": "gap-3",
-                "answer": "stable",
-                "providerAnswer": "stable",
+                "answer": "crazy",
+                "providerAnswer": "crazy",
                 "occurrence": 1,
                 "acceptedAnswers": [
-                    "stable"
+                    "crazy"
                 ]
             },
             {
                 "id": "gap-4",
-                "answer": "please",
-                "providerAnswer": "please",
+                "answer": "sound",
+                "providerAnswer": "sound",
                 "occurrence": 1,
                 "acceptedAnswers": [
-                    "please"
+                    "sound"
                 ]
             },
             {
                 "id": "gap-5",
-                "answer": "started",
-                "providerAnswer": "started",
+                "answer": "choose",
+                "providerAnswer": "choose",
                 "occurrence": 1,
                 "acceptedAnswers": [
-                    "started"
+                    "choose"
                 ]
             }
         ],
         "pedagogy": {
             "maxAttempts": 3,
-            "application": "Cars - Technology as a Private Bubble"
+            "application": "The Future Is Getting Weird"
         },
         "verification": {
             "spotifyRecordingConfirmed": false,

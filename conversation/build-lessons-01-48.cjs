@@ -2,8 +2,11 @@ const fs = require('fs');
 const path = require('path');
 
 const directory = __dirname;
+global.window = {};
+require('./conversation-lessons-01-48-data.js');
 
 for (let lesson = 1; lesson <= 48; lesson += 1) {
+    const inventions = window.CONVERSATION_LESSONS_01_48[lesson].inventionsLab;
     const padded = String(lesson).padStart(2, '0');
     const previous = lesson === 1 ? 'conversation.html' : `licao-${String(lesson - 1).padStart(2, '0')}.html`;
     const next = `licao-${String(lesson + 1).padStart(2, '0')}.html`;
@@ -17,7 +20,7 @@ for (let lesson = 1; lesson <= 48; lesson += 1) {
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="conversation-lessons-49-64.css">
-    <link rel="stylesheet" href="conversation-lesson-theme.css">
+    <link rel="stylesheet" href="conversation-lesson-theme.css">${inventions ? '\n    <link rel="stylesheet" href="inventions-lab.css">' : ''}
 </head>
 <body class="bg-gray-900 text-white" data-lesson="${lesson}">
     <header class="bg-gray-800 shadow-lg sticky top-0 z-10 border-b border-gray-700">
@@ -46,7 +49,7 @@ for (let lesson = 1; lesson <= 48; lesson += 1) {
     <script src="conversation-lessons-01-48-data.js"></script>
     <script src="conversation-music-catalog-01-48.js"></script>
     <script src="conversation-music-cloze.js"></script>
-    <script src="conversation-lessons-runtime.js"></script>
+    <script src="conversation-lessons-runtime.js"></script>${inventions ? '\n    <script src="inventions-lab.js"></script>' : ''}
     <script src="../js/flashcard-pronunciation.js"></script>
     <script src="../js/lesson-flashcard-save.js"></script>
     <script src="conversation-lesson-theme.js"></script>

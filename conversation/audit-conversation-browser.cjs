@@ -167,6 +167,82 @@ async function checkGameNight(page) {
     assert.equal(await active.locator('h3').textContent(), 'Work');
 }
 
+async function checkInventionsLab(page, profile) {
+    const assert = require('node:assert/strict');
+    const active = page.locator('.slide.active');
+    const act = async (...keys) => active.evaluate((root, commands) => {
+        for (const key of commands) {
+            const button = root.querySelector(`[data-do="${key}"]`);
+            if (!button || button.disabled) throw Error('Unavailable action: ' + key);
+            button.click();
+        }
+    }, keys);
+    async function go(number) {
+        await page.evaluate(target => {
+            const current = Number(document.querySelector('#slide-counter').textContent.split('/')[0]);
+            for (let i=0; i<Math.abs(current-target); i++) document.querySelector(current>target?'#prev-btn':'#next-btn').click();
+        },number);
+    }
+    async function capture(name) {
+        await page.waitForTimeout(510);
+        assert.ok(await active.evaluate(el=>el.scrollWidth <= el.clientWidth+1), 'Slide overflow on ' + name);
+        await page.screenshot({path:path.join(artifactDir,'lab-'+profile.name+'-'+name+'.png')});
+    }
+    await go(1);
+    await act('toggle:0','toggle:2','toggle:6');
+    assert.equal(await active.locator('.il-option:disabled').count(),5);
+    await capture('warmup');
+    await go(4);
+    await act('toggle:0','toggle:1','toggle:4','score');
+    assert.equal(await active.locator('h3').textContent(),'Perfectly Normal');
+    await act('teacher','score');
+    assert.match(await active.locator('.il-feature').textContent(),/Student · Perfectly Normal/);
+    await act('reset','score');
+    assert.equal(await active.locator('h3').textContent(),'Suspiciously Productive');
+    await go(5);
+    await act('real','rate:0');
+    await capture('product');
+    await act('next');
+    for (const key of ['fake','fake','real','fake','real','real','fake']) await act(key,'rate:1','next');
+    assert.match(await active.locator('h3').textContent(),/8 out of 8/);
+    await go(7);
+    await act('buy:0','buy:5');
+    assert.equal(await active.locator('.il-wallet b').textContent(),'$0');
+    assert.equal(await active.locator('.il-option:disabled').count(),8);
+    await capture('shop');
+    await act('switch','refund:0');
+    assert.equal(await active.locator('.il-wallet b').textContent(),'$600');
+    await go(8);
+    for (let i=0;i<10;i++) await act('choose:'+i%3,'next');
+    assert.equal(await active.locator('.il-summary').count(),10);
+    await act('edit:1','choose:0','next');
+    assert.match(await active.locator('h3').textContent(),/Yes · 5/);
+    await go(7);
+    assert.equal(await active.locator('.il-effect').count(),1);
+    await go(10);
+    await act('choose:0');
+    await capture('dilemma');
+    await act('next');
+    for (let i=1;i<7;i++) await act('choose:'+i%2,'next');
+    assert.equal(await active.locator('.il-summary').count(),7);
+    await go(11);
+    for (const zone of await active.locator('.drop-zone').all()) {
+        await active.getByRole('button',{name:await zone.getAttribute('data-answer'),exact:true}).click();
+        await zone.click();
+    }
+    await active.locator('#check-answers-btn').click();
+    assert.equal(await active.locator('.practice-correct').count(),6);
+    await go(12);
+    await act('example','timer');
+    await go(13);
+    await go(12);
+    assert.match(await active.locator('[data-do="timer"]').textContent(),/Resume|Start/);
+    await act('draw','problem','verdict:1');
+    await capture('pitch');
+    await act('verdict:0','reset');
+    assert.equal(await active.locator('[data-do="draw"]').count(),1);
+}
+
 async function auditPage(browser, baseUrl, lessonNumber, profile, capture = false) {
     const context = await browser.newContext({
         viewport: profile.viewport,
@@ -251,7 +327,7 @@ async function auditPage(browser, baseUrl, lessonNumber, profile, capture = fals
         if (structural.nestedFlashcardButtons !== 0) errors.push(`flashcards contain ${structural.nestedFlashcardButtons} invalid nested interactive controls`);
         if (structural.debates.some((count) => count !== 4)) errors.push(`debate counts are ${structural.debates.join('/')}`);
         if (structural.contexts !== expectedKinds.filter((kind) => kind === 'context').length || structural.practiceZones !== 6) errors.push('context or practice contract missing');
-        const expectsHomeworkOptions = [7, 11, 14, 42, 44, 47].includes(lessonNumber) || lessonNumber >= 49;
+        const expectsHomeworkOptions = [7, 11, 14, 42, 44, 46, 47].includes(lessonNumber) || lessonNumber >= 49;
         if (!expectsHomeworkOptions && (!structural.homeworkModel || structural.homeworkMode !== 'modeled' || structural.homeworkOptions !== 0)) errors.push(`modeled homework contract failed: ${JSON.stringify(structural)}`);
         if (expectsHomeworkOptions && (structural.homeworkMode !== 'options' || structural.homeworkOptions !== 3 || structural.homeworkModel)) errors.push(`three-option homework contract failed: ${JSON.stringify(structural)}`);
         structural.flashcardSemantics.forEach((card, index) => {
@@ -350,6 +426,7 @@ async function auditPage(browser, baseUrl, lessonNumber, profile, capture = fals
                 await page.screenshot({ path: path.join(artifactDir, `l${padded}-${profile.name}-slide-${captureSlide + 1}.png`), fullPage: true });
             }
         }
+        if (lessonNumber === 46) await checkInventionsLab(page, profile);
         if (lessonNumber === 50) await checkGameNight(page);
     } catch (error) {
         errors.push(`audit exception: ${error.message}`);
