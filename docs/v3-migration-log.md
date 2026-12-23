@@ -489,6 +489,7 @@ Verificação desta rodada: as quatro auditorias V3 passaram. A navegação foi 
 - A mala aceita três algarismos distintos de 1 a 6. A verificação das 120 combinações encontrou uma única solução. O ranking usa as cinco frases escolhidas pelo professor, embaralha a ordem de apresentação e fixa as posições. A L60 conserva seus cartões e a troca final.
 - Ao abrir a mala, o aluno ganha um dos cinco prêmios por sorteio. A opção “See the other prizes” mostra os outros quatro sem alterar o prêmio recebido.
 - O homework oferece uma análise curta de um jogo favorito, duas histórias verdadeiras e uma inventada ou um áudio de um minuto sobre o prêmio da mala.
+- O encerramento da L50 voltou a exibir em itálico a frase escolhida pelo professor sobre continuar brincando ao envelhecer.
 - As quatro auditorias V3 e as de conteúdo e música de Conversation 49–64 passaram. As aulas 50 e 60 passaram na navegação em computador e celular. A L50 teve conferência visual e testes das interações, incluindo palpite e revelação, senha, sorteio, votação e dilemas. Os testes de navegador simularam os serviços de música. Alterações locais.
 
 ## 2026-12-23 · Conversation — conclusão da lição

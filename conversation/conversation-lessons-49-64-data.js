@@ -246,7 +246,7 @@
                 'Record a one-minute voice note for a friend. How did you open the suitcase? What did you win? Would you keep the prize or trade it? Why?'
             ],
             homeworkFooter: 'Use at least two expressions from today’s game night.',
-            closing: 'One last call. Who had the better poker face tonight?'
+            closing: 'We don’t stop playing because we grow old; we grow old because we stop playing.'
         }),
 
         51: lesson({
