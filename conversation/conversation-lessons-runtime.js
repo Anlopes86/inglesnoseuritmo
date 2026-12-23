@@ -156,16 +156,18 @@
             </section>`;
     }
 
-    function mountBlindRanking(root, cards) {
+    function mountBlindRanking(root, block) {
         const message = root.querySelector('[data-ranking-message]');
         const reveal = root.querySelector('[data-ranking-reveal]');
         const positions = Array.from(root.querySelectorAll('[data-ranking-position]'));
         const labels = positions.map((position) => position.querySelector('[data-ranking-label]'));
-        const ranked = Array(cards.length).fill(null);
+        const deal = () => block.shuffle ? window.ConversationGameNight.shuffle(block.cards) : block.cards;
+        let cards = deal();
+        const ranked = Array(positions.length).fill(null);
         let placed = 0;
         let cardRevealed = false;
         let swapFrom = null;
-        let swapUsed = false;
+        let swapUsed = block.allowSwap === false;
 
         function render() {
             const complete = placed === cards.length;
@@ -191,10 +193,11 @@
 
         reveal.addEventListener('click', () => {
             if (placed === cards.length) {
+                cards = deal();
                 ranked.fill(null);
                 placed = 0;
                 swapFrom = null;
-                swapUsed = false;
+                swapUsed = block.allowSwap === false;
             } else {
                 cardRevealed = true;
             }
@@ -208,7 +211,7 @@
                 placed += 1;
                 cardRevealed = false;
                 render();
-                (placed === cards.length ? positions[0] : reveal).focus({ preventScroll: true });
+                (placed === cards.length && !swapUsed ? positions[0] : reveal).focus({ preventScroll: true });
                 return;
             }
             if (swapFrom === null) swapFrom = index;
@@ -322,9 +325,10 @@
     const slides = Array.from(document.querySelectorAll('.slide'));
     lesson.contexts.forEach((block, index) => {
         if (block.blindRanking) {
-            mountBlindRanking(document.querySelector(`[data-context-index="${index}"] [data-blind-ranking]`), block.cards);
+            mountBlindRanking(document.querySelector(`[data-context-index="${index}"] [data-blind-ranking]`), block);
         }
     });
+    if (lesson.gameNight) window.ConversationGameNight.mount(lesson, escapeHtml);
     const prevBtn = document.getElementById('prev-btn');
     const nextBtn = document.getElementById('next-btn');
     const counter = document.getElementById('slide-counter');
@@ -344,6 +348,7 @@
         progressBar.style.width = `${((currentSlide + 1) / slides.length) * 100}%`;
         progressBar.setAttribute('aria-valuenow', String(currentSlide + 1));
         document.getElementById('lesson-main').scrollTo({ top: 0, behavior: 'smooth' });
+        if (lesson.gameNight && window.scrollY) window.scrollTo(0, 0);
         const activeSlide = slides[currentSlide];
         const musicRoot = activeSlide?.querySelector('[data-conversation-music-cloze]');
         if (musicRoot) window.ConversationMusicCloze?.mount(musicRoot);
@@ -420,13 +425,15 @@
         feedback.textContent = answered < zones.length ? 'Complete every sentence first.' : correct === zones.length ? 'Perfect — all six expressions match.' : `${correct} of ${zones.length} correct. Review the highlighted answers.`;
     });
 
-    document.getElementById('finish-lesson-btn-main').addEventListener('click', () => {
-        if (typeof window.markLessonAsComplete === 'function') window.markLessonAsComplete('conversation', lessonNumber);
-        else {
-            localStorage.setItem(`lesson_conversation_${lessonNumber}_completed`, 'true');
-            window.location.href = 'conversation.html';
-        }
-    });
+    const finish = document.getElementById('finish-lesson-btn-main');
+    finish.insertAdjacentHTML('afterend', '<p id="lesson-finish-feedback" role="alert" lang="pt-BR" class="mt-4 text-lg text-amber-200 max-w-xl"></p>');
+    // progress-manager handles both numbered and special lessons in the capture phase.
+    if (typeof window.markLessonAsComplete !== 'function') {
+        finish.addEventListener('click', () => {
+            document.getElementById('lesson-finish-feedback').textContent =
+                'O serviço de progresso não carregou. Confira a conexão e recarregue a página.';
+        });
+    }
 
     showSlide(0);
 }());

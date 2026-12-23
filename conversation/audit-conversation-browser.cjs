@@ -82,6 +82,91 @@ function close(server) {
     return new Promise((resolve) => server.close(resolve));
 }
 
+async function checkGameNight(page) {
+    const assert = require('node:assert/strict');
+    const active = page.locator('.slide.active');
+    const click = (selector) => active.locator(selector).click({ timeout: 4000 });
+    const pick = (index) => active.locator('.gn-choice').nth(index).click({ timeout: 4000 });
+    async function goTo(number) {
+        const current = Number((await page.locator('#slide-counter').textContent()).split('/')[0]);
+        for (let i = 0; i < Math.abs(current - number); i++) {
+            await page.locator(current > number ? '#prev-btn' : '#next-btn').click();
+        }
+    }
+    await goTo(1);
+    await pick(1);
+    await pick(0);
+    await pick(1);
+    assert.equal(await active.locator('h3').textContent(), 'The Competitor');
+    await goTo(2);
+    await goTo(1);
+    assert.equal(await active.locator('h3').textContent(), 'The Competitor');
+    await click('.gn-action');
+    await goTo(4);
+    await pick(2);
+    assert.equal(await active.locator('[data-truth]').count(), 0);
+    await pick(1);
+    await click('.gn-action');
+    assert.match(await active.locator('[data-truth="false"]').textContent(), /Ronaldinho Gaúcho/);
+    assert.equal(await active.locator('[data-truth="true"]').count(), 2);
+    assert.equal(await active.locator('h3').textContent(), 'You caught the bluff!');
+    await click('.gn-back');
+    await pick(0);
+    await click('.gn-action');
+    assert.equal(await active.locator('h3').textContent(), 'Your teacher fooled you!');
+    await goTo(5);
+    for (const clue of await active.locator('.gn-clues summary').all()) await clue.click();
+    for (const code of ['111', '673', '653', '231']) {
+        await active.locator('#gn-code').fill(code);
+        await click('form button');
+        assert.equal(await active.locator('.gn-prize').count(), Number(code === '231'));
+        if (code === '653') assert.match(await active.locator('#gn-feedback').textContent(), /Still locked/);
+        if (code === '673') assert.match(await active.locator('#gn-feedback').textContent(), /1 to 6/);
+    }
+    const prize = await active.locator('.gn-prize h3').textContent();
+    const others = active.locator('#gn-feedback li');
+    assert.ok(await others.first().isHidden());
+    await click('#gn-feedback summary');
+    assert.ok(await others.first().isVisible());
+    assert.equal(await others.count(), 4);
+    assert.equal(new Set([prize, ...await others.allTextContents()]).size, 5);
+    assert.equal(await active.locator('.gn-prize h3').textContent(), prize);
+    await click('#gn-feedback summary');
+    assert.ok(await others.first().isHidden());
+    await click('#gn-feedback .gn-back');
+    await goTo(8);
+    const positions = active.locator('[data-ranking-position]');
+    for (let i = 0; i < 5; i++) {
+        await click('[data-ranking-reveal]');
+        await positions.nth(i).click({ timeout: 4000 });
+        assert.ok(await positions.nth(i).isDisabled());
+    }
+    assert.equal(new Set(await active.locator('[data-ranking-label]').allTextContents()).size, 5);
+    await click('[data-ranking-reveal]');
+    await goTo(10);
+    for (let i = 0; i < 8; i++) await pick(i % 2);
+    assert.equal(await active.locator('.gn-verdict').count(), 8);
+    assert.match(await active.locator('h3').textContent(), /4 red flags/);
+    await click('.gn-back');
+    await pick(0);
+    assert.match(await active.locator('h3').textContent(), /5 red flags/);
+    await goTo(11);
+    for (const zone of await active.locator('.drop-zone').all()) {
+        await active.getByRole('button', { name: await zone.getAttribute('data-answer'), exact: true }).click();
+        await zone.click();
+    }
+    await click('#check-answers-btn');
+    assert.equal(await active.locator('.practice-correct').count(), 6);
+    await goTo(12);
+    for (let i = 0; i < 6; i++) {
+        await pick(i % 2);
+        await click('.gn-action');
+        assert.match(await active.locator('.gn-result').textContent(), /Plot twist/);
+        await click('.gn-action');
+    }
+    assert.equal(await active.locator('h3').textContent(), 'Work');
+}
+
 async function auditPage(browser, baseUrl, lessonNumber, profile, capture = false) {
     const context = await browser.newContext({
         viewport: profile.viewport,
@@ -256,14 +341,16 @@ async function auditPage(browser, baseUrl, lessonNumber, profile, capture = fals
             const targetSlide = lessonNumber === 48 ? 12 : lessonNumber === 39 ? 10 : lessonNumber === 17 || lessonNumber === 35 || lessonNumber === 45 || lessonNumber === 47 ? 2 : 3;
             const targetSlides = lessonNumber === 9001 || lessonNumber === 9002 ? [0, 4, 7, 11, 12] : lessonNumber === 31 ? [1, 2, 10] : [targetSlide];
             if (lessonNumber === 52) targetSlides.push(expectedKinds.indexOf('context'), expectedKinds.indexOf('speaking'));
+            if (lessonNumber === 50) targetSlides.push(0, 4, 7, 9, 11);
             for (const captureSlide of targetSlides) {
                 while (Number((await page.locator('#slide-counter').textContent()).split('/')[0].trim()) - 1 > captureSlide) await page.locator('#prev-btn').click();
                 while (Number((await page.locator('#slide-counter').textContent()).split('/')[0].trim()) - 1 < captureSlide) await page.locator('#next-btn').click();
                 if (captureSlide === 2) await page.waitForSelector('.slide.active [data-music-state="ready"]', { timeout: 5000 });
-                await page.waitForTimeout(300);
+                await page.waitForTimeout(lessonNumber === 50 ? 550 : 300);
                 await page.screenshot({ path: path.join(artifactDir, `l${padded}-${profile.name}-slide-${captureSlide + 1}.png`), fullPage: true });
             }
         }
+        if (lessonNumber === 50) await checkGameNight(page);
     } catch (error) {
         errors.push(`audit exception: ${error.message}`);
     } finally {
@@ -289,7 +376,7 @@ async function main() {
     const requestedProfile = process.env.CONVERSATION_BROWSER_PROFILE;
     const profiles = requestedProfile ? allProfiles.filter((profile) => profile.name === requestedProfile) : allProfiles;
     if (!profiles.length) throw new Error(`Unknown CONVERSATION_BROWSER_PROFILE: ${requestedProfile}`);
-    const critical = new Set([3, 13, 17, 24, 31, 35, 39, 43, 45, 47, 48, 49, 52, 56, 64, 9001, 9002]);
+    const critical = new Set([3, 13, 17, 24, 31, 35, 39, 43, 45, 47, 48, 49, 50, 52, 56, 64, 9001, 9002]);
     const requestedLessons = process.env.CONVERSATION_BROWSER_LESSONS
         ? new Set(process.env.CONVERSATION_BROWSER_LESSONS.split(',').map(Number))
         : null;

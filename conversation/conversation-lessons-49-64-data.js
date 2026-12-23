@@ -110,69 +110,143 @@
         }),
 
         50: lesson({
-            title: 'Games, Puzzles & Escape Rooms', icon: 'fa-puzzle-piece', accent: 'indigo',
-            warmupTitle: 'Warm-up: Your Move', warmupIntro: 'A good game can reveal logic, creativity, patience, and who becomes suspiciously competitive over a plastic sheep.',
-            warmups: ['If you could get the same people together to play one game again, what would you play?', 'Do you prefer solving a puzzle alone or thinking aloud with a team?', 'How competitive are you when you play with other people?', 'Have you ever stopped playing a game because the rules were confusing?'],
+            title: 'Game Night — Bluff, Guess & Laugh', icon: 'fa-dice', accent: 'indigo', gameNight: true,
+            warmupTitle: 'What Kind of Player Are You?',
+            warmupIntro: 'Three quick decisions. Go with your gut, then see if your teacher agrees with your result.',
+            warmups: [
+                'Which part of your result sounds just like you?',
+                'Who in your family turns a friendly game into a championship?',
+                'What’s the funniest excuse you’ve heard for losing?',
+                'How would your best friend describe you on game night?'
+            ],
+            quiz: {
+                profiles: [
+                    ['The Peacekeeper', 'You’d rather lose a round than lose a friend. You usually get invited back.'],
+                    ['The Competitor', 'You say “one more game” until you win. Then, suddenly, it’s getting late.'],
+                    ['The Mastermind', 'You’ve memorized the rules. Especially the ones that help you win.'],
+                    ['The Snack Manager', 'You know exactly how many slices are left. The score? No idea.']
+                ],
+                rounds: [
+                    ['Someone plays a Draw Four against you in UNO. What do you do?', [
+                        'Smile. It’s just a game.', 'Start planning my comeback.', 'Check if that move was legal.', 'Grab four cards and another slice of pizza.'
+                    ]],
+                    ['You’ve just lost three games in a row. What do you say?', [
+                        '“Well played! That was fun.”', '“One more. I mean it this time.”', '“I think I’ve figured out your strategy.”', '“Did anyone order dessert?”'
+                    ]],
+                    ['Ten minutes in, someone is still explaining the rules. What’s your next move?', [
+                        'Suggest a practice round for everyone.', 'Ask how many points I need to win.', 'Read the fine print on the last page.', 'Head to the kitchen before the ice melts.'
+                    ]]
+                ]
+            },
             expressions: [
-                E('To take turns', 'To act one after another in an agreed order.', 'Players take turns moving one piece.', 'With only one clue card, everyone needs {gap}.'),
-                E('To play by the rules', 'To follow the agreed instructions of a game.', 'The match stays fair when everyone plays by the rules.', 'Even a creative player should agree {gap}.'),
-                E('To think several moves ahead', 'To predict later consequences before acting.', 'A strong chess player thinks several moves ahead.', 'The maze becomes easier when you learn {gap}.'),
-                E('A lucky guess', 'A correct answer reached without enough knowledge.', 'I did not know the code; it was a lucky guess.', 'Choosing the correct key on the first try was {gap}.'),
-                E('To crack the code', 'To solve a difficult system, message, or puzzle.', 'The team cracked the code with thirty seconds left.', 'One final pattern helped us {gap}.'),
-                E('A level playing field', 'A situation in which everyone has a fair chance.', 'Clear rules create a level playing field.', 'Equal starting resources gave the teams {gap}.')
+                E('To take turns', 'To do something one person at a time.', 'We take turns choosing the movie.', 'After three arguments about the playlist, we agreed {gap} picking songs.'),
+                E('A sore loser', 'Someone who gets upset when they lose.', 'My brother is such a sore loser.', 'Dad blamed the cards, the table and the lighting. He’s such {gap}!'),
+                E('To keep a straight face', 'To look serious even when you want to laugh.', 'I couldn’t keep a straight face during the meeting.', 'I tried {gap} when my boss joined the video call with a cat filter on.'),
+                E('A lucky guess', 'A correct answer you got by chance.', 'I didn’t know the answer. It was a lucky guess!', 'I had no idea which story was false. It was just {gap}.'),
+                E('To crack the code', 'To figure out the solution to a puzzle.', 'We cracked the code with seconds to spare.', 'With one clue left, we managed {gap} and open the suitcase.'),
+                E('To get carried away', 'To get so excited that you go a little too far.', 'We got carried away and played until three in the morning.', 'It’s easy {gap} when the next episode starts automatically.')
             ],
             songs: [
-                S('Poker Face', 'Lady Gaga', null, 'Dance-pop uses poker language to play with bluffing, confidence, and the feelings people keep hidden.', 'Bluffing and keeping a straight face', ['poker', 'confident', 'hidden feelings'], [
-                    'What clues tell you that someone is hiding something in a game?',
-                    'What makes a game exciting for you?',
-                    'How good are you at card games?',
-                    'What games do you enjoy playing with other people?'
+                S('Poker Face', 'Lady Gaga', null, 'Could you keep a straight face if someone called your bluff?', 'How Good Is Your Poker Face?', ['poker', 'confident', 'hidden feelings'], [
+                    'When was the last time you pretended to like a gift?',
+                    'What gives you away when you try to bluff?',
+                    'Have you ever nodded through a meeting without understanding a word?',
+                    'Which is harder to fake enthusiasm for, a terrible haircut or a terrible meal?'
                 ]),
-                S('Video Games', 'Lana Del Rey', null, 'A dreamy pop song places video games among the quiet routines and memories of a relationship.', 'Video games and ways to unwind', ['video games', 'dreamy', 'memories'], [
-                    'What kinds of video games do you enjoy, and what keeps them interesting?',
-                    'What do you like doing when you want to relax after a busy day?',
-                    'What games or hobbies do you enjoy doing with other people?',
-                    'What game did you enjoy most when you were younger?'
+                S('Video Games', 'Lana Del Rey', null, 'Think of a quiet evening you’d love to have again. What were you doing?', 'Being an Adult Is Weird', ['video games', 'dreamy', 'memories'], [
+                    'What did you find boring as a kid that you absolutely love now?',
+                    'As a kid, what did you imagine adults did with all their money?',
+                    'What does a perfect Friday night look like these days?',
+                    'If nobody could reach you on Saturday, how would you spend the day?'
                 ]),
-                S('The Game of Love', 'Santana feat. Michelle Branch', null, 'A warm pop-rock duet uses the language of games to describe attraction and the uncertainty of romance.', 'Getting to know someone', ['romance', 'warm', 'uncertainty'], [
-                    'What do you and your friends like doing in your free time?',
-                    'Do you enjoy playing games with your girlfriend or boyfriend? What games do you like playing together?',
-                    'What do you like talking about when you meet someone new?',
-                    'What can people do to make a new person feel welcome?'
+                S('The Game of Love', 'Santana feat. Michelle Branch', null, 'Where do you draw the line between a funny habit and a real deal-breaker?', 'Red Flag or No Big Deal?', ['romance', 'warm', 'uncertainty'], [
+                    'Which of these habits are you secretly guilty of?',
+                    'What’s a tiny habit that drives you up the wall?',
+                    'Which habit would you forgive in a friend but hate in a roommate?',
+                    'What would your friends add to this list about you?'
                 ])
             ],
+            bluff: {
+                lie: 1,
+                claims: [
+                    'I’ve been taken to the hospital by ambulance.',
+                    'I’ve met Ronaldinho Gaúcho in person.',
+                    'Last week, I missed my ride back from Porto Alegre to Portela.'
+                ],
+                support: ['Who was with you?', 'What happened next?', 'I think the lie is… because…']
+            },
+            vote: {
+                situations: [
+                    'Someone claps when the plane lands.',
+                    'A friend sends you an eight-minute voice message.',
+                    'You’re watching a series together. They watch the next episode without you.',
+                    'Someone puts ketchup on pizza.',
+                    'Nobody can eat until your friend takes a photo of every dish.',
+                    'They text “I’m on my way” from the shower.',
+                    'Your roommate sets ten alarms and sleeps through all of them.',
+                    'A friend reads your message and replies three days later.'
+                ],
+                support: ['That wouldn’t bother me.', 'That’s a deal-breaker for me.', 'Honestly, I do that too.']
+            },
             contexts: [
-                C(
-                    'The Locked Suitcase',
-                    'Three digits from 1 to 5, with no repeats',
-                    'Open the clues one at a time. Say the code you’d try before opening the last card.',
-                    'Which clue helped you narrow it down the most?',
-                    [
+                {
+                    title: 'The Mysterious Suitcase', icon: 'fa-suitcase', revealCards: true,
+                    kicker: 'Las Vegas · Room 404',
+                    intro: 'You’re checking out when you spot a suitcase under the bed. A note says, “If you can open it, what’s inside is yours.” Would you call reception or try your luck?',
+                    prompt: 'What’s the strangest thing you can imagine finding inside?',
+                    cards: [
                         { title: 'Clue 1', text: 'The first digit is double the last digit.' },
                         { title: 'Clue 2', text: 'The last digit is odd.' },
-                        { title: 'Clue 3', text: 'The middle digit is one more than the first digit.' },
-                        { title: 'Check the Code', text: '231. The first digit is 2, the last is 1, and the middle is 3.' }
+                        { title: 'Clue 3', text: 'The middle digit is one more than the first digit.' }
                     ],
-                    'fa-lock', { revealCards: true }
-                ),
-                C(
-                    'Choose Your Game',
-                    'A free hour to play',
-                    'You have one free hour. Choose the kind of game you would enjoy playing.',
-                    'Which option would you choose, and what makes it a good way to spend your free time?',
-                    [
-                        { title: 'A Mobile Game', text: 'A quick game you can play on your phone during a break.' },
-                        { title: 'A Video Game', text: 'A game with a story, a challenge, or a world to explore.' },
-                        { title: 'A Card Game', text: 'A familiar game with simple rules and a little luck.' },
-                        { title: 'A Board Game', text: 'A relaxed game to enjoy with family or friends.' }
-                    ],
-                    'fa-dice'
-                )
+                    suitcase: {
+                        code: '231', explanation: 'The last digit could be 1 or 3. If it were 3, the first digit would be 6 and the middle one would have to be 7. That’s out of range! So the last digit is 1, the first is 2 and the middle is 3.',
+                        prizes: [
+                            ['A free trip to a destination chosen by your mother.', 'Where do you think she’d send you?'],
+                            ['$10,000 that you must spend today.', 'It’s 11:30 p.m. What’s your first purchase?'],
+                            ['A luxury dinner with your favorite celebrity.', 'Who gets the other seat, and what’s your opening question?'],
+                            ['A professional karaoke machine.', 'The neighbors are listening. What’s your opening song?'],
+                            ['Free pizza every Friday for the rest of your life.', 'You have to pick one topping forever. What’s your choice?']
+                        ]
+                    }
+                },
+                {
+                    title: 'Blind Ranking', icon: 'fa-list-ol', blindRanking: true, shuffle: true, allowSwap: false,
+                    kicker: 'The best feelings in adult life',
+                    intro: 'Reveal five surprises, one at a time. Pick a spot and explain your choice. Number one is the best. Once you choose, it’s final!',
+                    prompt: 'Which choice made you wish you’d saved the top spot?',
+                    cards: [
+                        'Finding money in an old jacket.',
+                        "Having plans canceled when you didn't want to go.",
+                        'Eating something delicious that someone else cooked.',
+                        'Getting into bed with freshly washed sheets.',
+                        'Getting an unexpected day off.'
+                    ].map((title) => ({ title })),
+                    support: ['I’m saving first place for…', 'Nothing can beat this.', 'I should’ve waited!']
+                }
             ],
-            speaking: { title: 'Game Night Stories', icon: 'fa-dice', instruction: 'Pick a question that makes you think of a game you’ve actually played.', prompts: ['What game do you usually play with friends or family?', 'Have you ever tried an escape room? What was it like?', 'Which game rule do people often misunderstand?', 'Do you prefer games based on luck, skill, or conversation?'], support: ['Players take turns…', 'The goal is to…', 'The clue suggests…', 'This keeps a level playing field because…'] },
-            homework: ['Explain the rules of a game you know well to a new player.', 'Describe a puzzle or escape-room experience and how you approached it.', 'Review a game by comparing fun, fairness, strategy, and replay value.'],
-            closing: 'We don’t stop playing because we grow old; we grow old because we stop playing.',
-            closingAuthor: 'Often attributed to George Bernard Shaw'
+            speaking: {
+                title: 'Would You Rather?', icon: 'fa-scale-balanced',
+                instruction: 'Pick a side and try to win your teacher over. Then reveal the twist. Still sure?',
+                rounds: [
+                    ['Work', 'Work four days a week for the same pay', 'Work five days a week for 30% more', 'On the four-day schedule, your day off is Wednesday. On the five-day schedule, you work from home.'],
+                    ['Home', 'Have a personal chef', 'Have someone clean your home every day', 'The chef only cooks spicy food. The cleaner arrives at 6 a.m.'],
+                    ['Social life', 'Send your last five searches to the family chat', 'Send your last five selfies to your boss', 'You get to delete one item first. Which option feels safer now?'],
+                    ['Superpowers', 'Speak every language', 'Teleport anywhere', 'You can only speak in a whisper, or you always arrive in pajamas.'],
+                    ['Chores', 'Never do laundry again', 'Never wash dishes again', 'The laundry comes back unfolded. The dishes all end up on the highest shelf.'],
+                    ['Money', 'Get $500,000 today', 'Get $5,000 a month for life', 'You have to spend half of each payment on other people. Who gets lucky?']
+                ],
+                prompts: ['Which choice was the easiest for you?', 'Which twist changed your mind?', 'What would make you pick the other option?', 'Which dilemma would divide your friends?'],
+                support: ['I’d rather…', 'I’d go with… because…', 'That changes everything!', 'I’m sticking with my choice.']
+            },
+            homeworkInstruction: 'Choose one challenge for our next class.',
+            homework: [
+                'Give a short review of a game you love. What keeps you coming back? What would you change? Who would you recommend it to?',
+                'Bring two true stories and one made-up story about yourself. Can you fool your teacher?',
+                'Record a one-minute voice note for a friend. How did you open the suitcase? What did you win? Would you keep the prize or trade it? Why?'
+            ],
+            homeworkFooter: 'Use at least two expressions from today’s game night.',
+            closing: 'One last call. Who had the better poker face tonight?'
         }),
 
         51: lesson({

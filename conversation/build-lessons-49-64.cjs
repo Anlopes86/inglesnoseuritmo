@@ -2,8 +2,11 @@ const fs = require('fs');
 const path = require('path');
 
 const directory = __dirname;
+global.window = {};
+require('./conversation-lessons-49-64-data.js');
 
 for (let lesson = 49; lesson <= 64; lesson += 1) {
+    const gameNight = window.CONVERSATION_LESSONS_49_64[lesson].gameNight;
     const previous = lesson === 49 ? 'licao-48.html' : `licao-${lesson - 1}.html`;
     const next = lesson === 64 ? 'conversation.html' : `licao-${lesson + 1}.html`;
     const html = `<!DOCTYPE html>
@@ -16,7 +19,7 @@ for (let lesson = 49; lesson <= 64; lesson += 1) {
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="conversation-lessons-49-64.css">
-    <link rel="stylesheet" href="conversation-lesson-theme.css">
+    <link rel="stylesheet" href="conversation-lesson-theme.css">${gameNight ? '\n    <link rel="stylesheet" href="conversation-game-night.css">' : ''}
 </head>
 <body class="bg-gray-900 text-white" data-lesson="${lesson}">
     <header class="bg-gray-800 shadow-lg sticky top-0 z-10 border-b border-gray-700">
@@ -44,7 +47,7 @@ for (let lesson = 49; lesson <= 64; lesson += 1) {
     <script src="../js/lyrics-service-v3.js"></script>
     <script src="conversation-lessons-49-64-data.js"></script>
     <script src="conversation-music-catalog-49-64.js"></script>
-    <script src="conversation-music-cloze.js"></script>
+    <script src="conversation-music-cloze.js"></script>${gameNight ? '\n    <script src="conversation-game-night.js"></script>' : ''}
     <script src="conversation-lessons-runtime.js"></script>
     <script src="../js/flashcard-pronunciation.js"></script>
     <script src="../js/lesson-flashcard-save.js"></script>

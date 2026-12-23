@@ -16,7 +16,7 @@ document.addEventListener('DOMContentLoaded', () => {
         'Sports, Rivalries & The World Cup', 'Heroes & Role Models', 'Food Around the World', 'The Paradox of Choice', 'The Ethics of Biohacking',
         'The Art of Storytelling', 'Movies, Series & Pop Culture', 'The Most Interesting Places on Earth', 'Weird Inventions & Crazy Ideas', 'Humor & The Power of Laughter',
         'Fun Predictions: Life in 2050',
-        'Names, Nicknames & Secret Identities', 'Games, Puzzles & Escape Rooms', 'Weather, Seasons & Mood',
+        'Names, Nicknames & Secret Identities', 'Game Night — Bluff, Guess & Laugh', 'Weather, Seasons & Mood',
         'Noise, Silence & Everyday Soundscapes', 'Birthdays, Gifts & Celebration Personalities',
         'Amusement Parks & Imaginary Attractions', 'What If…? Absurd Scenarios',
         'Books, Bookshops & Reading Personalities', 'Unpopular Opinions & Friendly Disagreement',
@@ -88,48 +88,12 @@ document.addEventListener('DOMContentLoaded', () => {
         return card;
     }
 
-    async function resolveViewerContext() {
-        const user = firebase.auth().currentUser;
-        if (!user) {
-            return { role: 'aluno', studentId: null };
-        }
-
-        const viewerDoc = await db.collection('students').doc(user.uid).get();
-        const viewerData = viewerDoc.exists ? viewerDoc.data() : {};
-        const role = viewerData.role || localStorage.getItem('loggedInUserRole') || 'aluno';
-
-        if (role === 'professor' || role === 'admin') {
-            const studentId = localStorage.getItem('selectedStudentId');
-            if (!studentId) {
-                return { role, studentId: null };
-            }
-
-            const studentDoc = await db.collection('students').doc(studentId).get();
-            if (!studentDoc.exists) {
-                return { role, studentId: null };
-            }
-
-            if (role === 'professor' && studentDoc.data().teacherId !== user.uid) {
-                throw new Error('Acesso negado ao aluno selecionado.');
-            }
-
-            return { role, studentId };
-        }
-
-        if (role !== 'aluno') {
-            throw new Error('Perfil sem acesso ao modulo.');
-        }
-
-        return { role, studentId: user.uid };
-    }
-
-    async function loadLessons() {
+    async function loadLessons(user) {
         try {
-            const { role, studentId } = await resolveViewerContext();
-            if (!studentId) throw new Error('Usuario nao identificado.');
-
-            const doc = await db.collection('students').doc(studentId).get();
-            const studentData = doc.exists ? doc.data() : {};
+            const context = await window.StudentContextReady;
+            const owner = await context.resolve(db, user);
+            const { role, studentDoc } = owner;
+            const studentData = studentDoc.data();
             const allProgress = studentData.progress ? studentData.progress : {};
             const progress = allProgress.conversation || {};
             const isManager = role === 'professor' || role === 'admin';
@@ -173,17 +137,21 @@ document.addEventListener('DOMContentLoaded', () => {
                 grid.appendChild(buildLessonCard(title, lessonNumber, state, isManager));
             });
 
+            context.wireLinks(owner);
             loadingDiv.classList.add('hidden');
             grid.classList.remove('hidden');
         } catch (error) {
             console.error('Erro ao carregar licoes de conversation:', error);
-            loadingDiv.textContent = 'Erro ao carregar licoes.';
+            loadingDiv.textContent = error.name === 'StudentContextError' ? error.message : 'Não foi possível carregar as lições. Recarregue a página.';
         }
     }
 
     firebase.auth().onAuthStateChanged((user) => {
+        grid.replaceChildren();
+        grid.classList.add('hidden');
+        loadingDiv.classList.remove('hidden');
         if (user) {
-            loadLessons();
+            loadLessons(user);
         } else {
             loadingDiv.textContent = 'Faca login para ver as licoes.';
         }

@@ -482,3 +482,18 @@ Verificação desta rodada: as quatro auditorias V3 passaram. A navegação foi 
 - As três propostas de homework tratam de perrengue de aeroporto, hábitos que mudam nas férias e viagem gratuita com uma condição. O aluno escolhe uma. Usado o formato de opções já disponível no player.
 - No teste específico de *Holiday*, foi usada a resposta real do LRCLIB. Os cinco campos vazios, a revelação e ocultação das respostas e a correção para 5/5 passaram no computador e no celular. As três opções de homework também tiveram conferência visual e de navegação.
 - Verificação: passaram as quatro auditorias V3 e as auditorias de conteúdo e música de Conversation 1–48. As lições 7 e 45 foram percorridas em computador e celular; os novos slides da L7 tiveram conferência visual. O teste de navegador usou respostas fictícias dos provedores musicais. Alterações locais.
+
+## 2026-12-23 · Conversation L50 — Game Night
+
+- A L50 mantém 14 slides e as três músicas. O quiz de perfil, o blefe com as três histórias do professor, a mala, o ranking, a votação e os dilemas usam o formato de aula particular. As expressões, a prática e as três opções de homework acompanham as atividades.
+- A mala aceita três algarismos distintos de 1 a 6. A verificação das 120 combinações encontrou uma única solução. O ranking usa as cinco frases escolhidas pelo professor, embaralha a ordem de apresentação e fixa as posições. A L60 conserva seus cartões e a troca final.
+- Ao abrir a mala, o aluno ganha um dos cinco prêmios por sorteio. A opção “See the other prizes” mostra os outros quatro sem alterar o prêmio recebido.
+- O homework oferece uma análise curta de um jogo favorito, duas histórias verdadeiras e uma inventada ou um áudio de um minuto sobre o prêmio da mala.
+- As quatro auditorias V3 e as de conteúdo e música de Conversation 49–64 passaram. As aulas 50 e 60 passaram na navegação em computador e celular. A L50 teve conferência visual e testes das interações, incluindo palpite e revelação, senha, sorteio, votação e dilemas. Os testes de navegador simularam os serviços de música. Alterações locais.
+
+## 2026-12-23 · Conversation — conclusão da lição
+
+- A lista e as aulas de Conversation preservam o aluno validado na abertura, inclusive pelos links de navegação e no retorno ao módulo. O salvamento continua validando a conta e o vínculo com o professor.
+- O botão de conclusão usa o mesmo fluxo nas aulas numeradas e especiais. Falhas de sessão, identificação ou gravação aparecem na própria aula, e o botão é liberado para nova tentativa.
+- O teste tools/audit-conversation-finish.cjs percorreu a L50 com perfis fictícios, seleção divergente em outra aba, falha e nova tentativa, retorno ao cartão concluído e cenários sem acesso. Conferência visual em computador e celular. Verificados também os cliques de conclusão na L1, L60 e especial da Islândia. Nenhum progresso real foi gravado.
+- Passaram as quatro auditorias V3, a de contexto do aluno e as de conteúdo e música de Conversation 49–64. O embaralhamento da L50 ficou no arquivo de Game Night. A auditoria editorial de Conversation 1–48 apresenta os mesmos 15 erros da versão anterior, relativos a L17, L48 e formatação dos dados.

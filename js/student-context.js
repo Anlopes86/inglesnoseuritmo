@@ -52,14 +52,18 @@
     }
 
     function wireLinks(context) {
-        if (!/\/(?:a1|a2|b1|b2|c1)-v3\//.test(scope.location.pathname)) return;
+        const conversation = /\/conversation\//.test(scope.location.pathname);
+        if (!conversation && !/\/(?:a1|a2|b1|b2|c1)-v3\//.test(scope.location.pathname)) return;
         // Preserve the validated context on reload and on returning to the hub.
         scope.history.replaceState(scope.history.state, '', link(scope.location.href, context));
         document.querySelectorAll('a[href]').forEach(anchor => {
             const href = anchor.getAttribute('href');
             if (!href || href.startsWith('#')) return;
             const url = new URL(href, scope.location.href);
-            if (url.origin === scope.location.origin && /(?:licao-\d+|(?:a1|a2|b1|b2|c1)-v3|home-aluno)\.html$/.test(url.pathname)) {
+            const internal = conversation
+                ? /\/conversation\/(?:conversation|licao-\d+|licao-especial-[a-z-]+)\.html$/.test(url.pathname)
+                : /(?:licao-\d+|(?:a1|a2|b1|b2|c1)-v3|home-aluno)\.html$/.test(url.pathname);
+            if (url.origin === scope.location.origin && internal) {
                 anchor.href = link(href, context);
             }
         });

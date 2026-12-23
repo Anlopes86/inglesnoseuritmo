@@ -33,11 +33,15 @@ async function resolveProgressViewerContext() {
     return context.resolve(firebase.firestore(), firebase.auth().currentUser);
 }
 
+function reportLessonProgressError(message, title) {
+    const feedback = document.getElementById?.('lesson-finish-feedback');
+    if (feedback) feedback.textContent = message;
+    else if (typeof showToast === 'function') showToast(message, 'error', title);
+}
+
 async function markLessonAsComplete(moduleId, lessonId) {
     if (!moduleId || !lessonId) {
-        if (typeof showToast === 'function') {
-            showToast('Modulo ou licao nao foram identificados corretamente.', 'error', 'Progresso indisponivel');
-        }
+        reportLessonProgressError('Não foi possível identificar a lição. Reabra a aula pelo painel.', 'Progresso indisponível');
         console.error('markLessonAsComplete foi chamada sem moduleId ou lessonId.');
         return false;
     }
@@ -47,17 +51,14 @@ async function markLessonAsComplete(moduleId, lessonId) {
         viewerContext = await resolveProgressViewerContext();
     } catch (error) {
         console.error('Erro ao validar contexto do progresso:', error);
-        if (typeof showToast === 'function') {
-            showToast(error.message || 'Nao foi possivel validar seu acesso a este aluno.', 'error', 'Acesso negado');
-        }
+        reportLessonProgressError(error.name === 'StudentContextError' ? error.message :
+            'Não foi possível validar o acesso. Confira a conexão e recarregue a página.', 'Acesso negado');
         return false;
     }
 
     const studentId = viewerContext.studentId;
     if (!studentId) {
-        if (typeof showToast === 'function') {
-            showToast('Faca login novamente ou selecione um aluno antes de salvar.', 'error', 'Usuario nao identificado');
-        }
+        reportLessonProgressError('Entre novamente ou selecione um aluno antes de salvar.', 'Usuário não identificado');
         return false;
     }
 
@@ -83,9 +84,7 @@ async function markLessonAsComplete(moduleId, lessonId) {
         return true;
     } catch (error) {
         console.error('Erro ao salvar progresso:', error);
-        if (typeof showToast === 'function') {
-            showToast('Nao foi possivel salvar o progresso agora.', 'error', 'Falha ao salvar');
-        }
+        reportLessonProgressError('Não foi possível salvar o progresso. Tente finalizar a lição novamente.', 'Falha ao salvar');
         return false;
     }
 }
@@ -120,6 +119,9 @@ window.isV3LessonComplete = isV3LessonComplete;
 
 function getLessonContextFromPath() {
     const path = window.location.pathname.replace(/\\/g, '/');
+    if (/\/conversation\/licao-especial-[a-z-]+\.html$/i.test(path)) {
+        return { moduleId: 'conversation', lessonNumber: Number(document.body.dataset.lesson) };
+    }
     const match = path.match(/\/([a-z0-9-]+)\/licao-(\d+)\.html$/i);
     if (!match) return null;
 
@@ -162,6 +164,9 @@ function wireStandardLessonFinish() {
         event.preventDefault();
         event.stopImmediatePropagation();
 
+        if (button.disabled) return;
+        const feedback = document.getElementById('lesson-finish-feedback');
+        if (feedback) feedback.textContent = '';
         button.disabled = true;
         const originalContent = button.innerHTML;
         button.innerHTML = 'Salvando... <i class="fas fa-spinner fa-spin ml-2"></i>';

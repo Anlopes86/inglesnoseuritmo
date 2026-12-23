@@ -47,7 +47,7 @@ var auth = firebase.auth();
 var db = firebase.firestore();
 
 window.StudentContextReady.then(context => {
-    if (!/\/(?:a1|a2|b1|b2|c1)-v3\//.test(window.location.pathname)) return;
+    if (!/\/(?:(?:a1|a2|b1|b2|c1)-v3\/|conversation\/licao-)/.test(window.location.pathname)) return;
     auth.onAuthStateChanged(async user => {
         if (!user) return;
         try { context.wireLinks(await context.resolve(db, user)); }
